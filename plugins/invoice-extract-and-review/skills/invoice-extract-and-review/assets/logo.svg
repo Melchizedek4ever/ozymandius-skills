@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Invoice Extract and Review</title>
+  <!-- tile -->
+  <path d="M224 0 H800 C923.7 0 1024 100.3 1024 224 V800 C1024 923.7 923.7 1024 800 1024 H224 C100.3 1024 0 923.7 0 800 V224 C0 100.3 100.3 0 224 0 Z" fill="#0e0e0e"/>
+  <!-- invoice: folded corner, torn bottom edge -->
+  <path d="M244 144 H604 L740 280 V840 L678 790 L616 840 L554 790 L492 840 L430 790 L368 840 L306 790 L212 840 V176 Q212 144 244 144 Z" fill="#ffffff"/>
+  <path d="M604 144 L740 280 H636 Q604 280 604 248 Z" fill="#b0b0b0"/>
+  <!-- dollar sign -->
+  <path d="M390 250 C378 226 354 218 332 218 C300 218 278 236 278 262 C278 320 392 292 392 352 C392 380 366 398 334 398 C306 398 284 386 274 362" fill="none" stroke="#0e0e0e" stroke-width="34" stroke-linecap="round"/>
+  <path d="M334 190 V426" fill="none" stroke="#0e0e0e" stroke-width="28" stroke-linecap="round"/>
+  <!-- line items, the middle one flagged -->
+  <path d="M290 500 H530" stroke="#0e0e0e" stroke-width="40" stroke-linecap="round"/>
+  <path d="M290 596 H452" stroke="#d10027" stroke-width="40" stroke-linecap="round"/>
+  <path d="M290 692 H434" stroke="#0e0e0e" stroke-width="40" stroke-linecap="round"/>
+  <!-- magnifier with approval check -->
+  <path d="M786 786 L880 880" stroke="#0e0e0e" stroke-width="124" stroke-linecap="round"/>
+  <circle cx="680" cy="680" r="190" fill="#0e0e0e"/>
+  <path d="M800 800 L880 880" stroke="#ffffff" stroke-width="68" stroke-linecap="round"/>
+  <circle cx="680" cy="680" r="160" fill="#ffffff"/>
+  <circle cx="680" cy="680" r="122" fill="#12a150"/>
+  <path d="M622 684 L664 726 L742 640" fill="none" stroke="#ffffff" stroke-width="42" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

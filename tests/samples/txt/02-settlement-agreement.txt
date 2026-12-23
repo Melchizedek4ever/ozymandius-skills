@@ -1,0 +1,19 @@
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Confidential Settlement Agreement and Mutual Release
+
+CONFIDENTIAL SETTLEMENT AGREEMENT AND MUTUAL RELEASE
+
+This Agreement is entered into as of October 15, 2026, by and between Marcus T. Delgado ("Claimant"), SSN 078-05-1120, residing at 1427 Orchard Way, Austin, TX 78704, and Brightline Logistics, Inc. ("Company"), a Delaware corporation. Firm reference: M-2025-387 (Delgado v. Brightline).
+
+1. Settlement Payment. Company shall pay Claimant the gross sum of $185,000.00 within fourteen (14) days. Payment shall be made by wire to Claimant's account; any card-based reimbursement of costs shall be charged to Company's corporate card 5555-5555-5555-4444.
+
+2. Release. Claimant releases all claims arising from employment through the Effective Date, including claims asserted in Case No. 1:26-cv-04417 (W.D. Tex.).
+
+3. Confidentiality. The parties shall keep the terms of this Agreement strictly confidential.
+
+4. Notices. To Claimant: marcus.delgado@example.net, (512) 555-0176. To Company: legal@brightline.example, attn. General Counsel, 512-555-0190 ext. 12.
+
+5. Tax Reporting. Company will issue IRS Form 1099 to Claimant at the Social Security number above (078-05-1120).
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.

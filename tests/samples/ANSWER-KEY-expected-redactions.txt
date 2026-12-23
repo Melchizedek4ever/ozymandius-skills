@@ -1,0 +1,129 @@
+
+##### 01-engagement-letter.txt — 11 redactions — detectedTypes: SSN, EMAIL, CREDIT_CARD, PHONE, CUSTOM_MATTER
+
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Engagement Letter - Hargrove Family Trust
+
+Whitfield & Osei LLP | 410 Market Street, Suite 900, Philadelphia, PA 19106
+
+October 20, 2026
+
+PRIVILEGED AND CONFIDENTIAL - ATTORNEY-CLIENT COMMUNICATION
+
+Re: Engagement for Trust Administration - Matter No. [REDACTED:CUSTOM_MATTER]
+
+Dear Ms. Hargrove:
+
+Thank you for selecting Whitfield & Osei LLP to represent you as successor trustee of the Hargrove Family Trust. This letter confirms the scope and terms of our engagement under Matter No. [REDACTED:CUSTOM_MATTER], internally referred to as [REDACTED:CUSTOM_MATTER].
+
+Client: Eleanor M. Hargrove. Date of birth: 04/11/1961. Social Security No.: [REDACTED:SSN]. Mailing address: 88 Linden Court, Bryn Mawr, PA 19010.
+
+Preferred contact: [REDACTED:EMAIL], mobile [REDACTED:PHONE], home [REDACTED:PHONE].
+
+Your responsible attorney is Daniel Osei ([REDACTED:EMAIL]), direct line [REDACTED:PHONE].
+
+Retainer: We request an advance fee deposit of $7,500. You authorized us to charge the deposit to the card ending in 1111 (full number on file: [REDACTED:CREDIT_CARD], exp. 09/29).
+
+Please sign and return a copy of this letter. If you have any questions, call our office at [REDACTED:PHONE].
+
+Sincerely, Daniel Osei, Partner
+
+
+##### 02-settlement-agreement.txt — 8 redactions — detectedTypes: SSN, EMAIL, CREDIT_CARD, PHONE, CUSTOM_MATTER
+
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Confidential Settlement Agreement and Mutual Release
+
+CONFIDENTIAL SETTLEMENT AGREEMENT AND MUTUAL RELEASE
+
+This Agreement is entered into as of October 15, 2026, by and between Marcus T. Delgado ("Claimant"), SSN [REDACTED:SSN], residing at 1427 Orchard Way, Austin, TX 78704, and Brightline Logistics, Inc. ("Company"), a Delaware corporation. Firm reference: [REDACTED:CUSTOM_MATTER] (Delgado v. Brightline).
+
+1. Settlement Payment. Company shall pay Claimant the gross sum of $185,000.00 within fourteen (14) days. Payment shall be made by wire to Claimant's account; any card-based reimbursement of costs shall be charged to Company's corporate card [REDACTED:CREDIT_CARD].
+
+2. Release. Claimant releases all claims arising from employment through the Effective Date, including claims asserted in Case No. 1:26-cv-04417 (W.D. Tex.).
+
+3. Confidentiality. The parties shall keep the terms of this Agreement strictly confidential.
+
+4. Notices. To Claimant: [REDACTED:EMAIL], [REDACTED:PHONE]. To Company: [REDACTED:EMAIL], attn. General Counsel, [REDACTED:PHONE] ext. 12.
+
+5. Tax Reporting. Company will issue IRS Form 1099 to Claimant at the Social Security number above ([REDACTED:SSN]).
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+
+##### 03-divorce-financial-disclosure.txt — 15 redactions — detectedTypes: SSN, EMAIL, CREDIT_CARD, PHONE, CUSTOM_MATTER
+
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Financial Disclosure Statement - In re Marriage of Pham
+
+SUPERIOR COURT OF CALIFORNIA, COUNTY OF SANTA CLARA
+
+In re the Marriage of: Linh T. Pham, Petitioner, and Andrew J. Pham, Respondent. Case No. 26FL004512.
+
+DECLARATION OF DISCLOSURE - DRAFT FOR CLIENT REVIEW (Matter [REDACTED:CUSTOM_MATTER])
+
+Petitioner: Linh T. Pham, SSN [REDACTED:SSN], phone [REDACTED:PHONE], email [REDACTED:EMAIL].
+
+Respondent: Andrew J. Pham, SSN [REDACTED:SSN], phone [REDACTED:PHONE], email [REDACTED:EMAIL].
+
+Minor child: Sophie Pham, age 9, SSN [REDACTED:SSN].
+
+Credit accounts: American Express [REDACTED:CREDIT_CARD] (balance $12,410); Visa [REDACTED:CREDIT_CARD] (balance $3,975); Discover [REDACTED:CREDIT_CARD] (joint, balance $1,220).
+
+Employer of Respondent: Northgate Semiconductor, HR contact [REDACTED:EMAIL], [REDACTED:PHONE].
+
+Note to client: please confirm the Visa balance before we file. Call me at [REDACTED:PHONE] or reply to [REDACTED:EMAIL]. - R. Khan
+
+
+##### 04-client-intake-memo.txt — 10 redactions — detectedTypes: SSN, EMAIL, PHONE, CUSTOM_MATTER
+
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Internal Memo - New Client Intake
+
+INTERNAL MEMORANDUM - ATTORNEY WORK PRODUCT
+
+To: Litigation Team | From: Priya Natarajan | Date: October 22, 2026
+
+Subject: [REDACTED:CUSTOM_MATTER] / [REDACTED:CUSTOM_MATTER] - conflicts check and intake
+
+We have been approached by Corvane Holdings regarding a potential acquisition ([REDACTED:CUSTOM_MATTER]) and a related dispute with a former supplier. Before opening matter [REDACTED:CUSTOM_MATTER], please run conflicts on the names below.
+
+Primary contact: Gregory Ashworth, CFO. Cell [REDACTED:PHONE]. Email [REDACTED:EMAIL]. His assistant, Tamsin Rowe, can be reached at [REDACTED:PHONE] or [REDACTED:EMAIL].
+
+Prior counsel referred them; the referral relates to our existing [REDACTED:CUSTOM_MATTER] engagement, so please keep both code names out of any external correspondence.
+
+For the background check, Mr. Ashworth provided SSN [REDACTED:SSN].
+
+Action items: (1) conflicts by Friday; (2) draft engagement letter; (3) calendar kickoff call.
+
+
+##### 05-edge-cases-should-NOT-redact.txt — 2 redactions — detectedTypes: SSN, EMAIL
+
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Edge Cases - Values That Should Stay
+
+This document contains values that LOOK sensitive but should NOT be redacted by Shadow Shield. Anything redacted here is a false positive (except the one control line at the end).
+
+Invalid SSNs (never issued): 000-12-3456, 666-45-1234, 912-34-5678, 123-00-4567, 123-45-0000.
+
+Bare 10-digit reference numbers (no separators): Docket ref 2125550147, invoice 6105550182.
+
+Phone-like numbers with invalid area/exchange: 112-555-0100, 212-055-0100.
+
+Card-like number that fails the Luhn check: 4111 1111 1111 1112.
+
+Case and statute numbers: Case No. 1:26-cv-04417; 42 U.S.C. 408(a)(7)(B); Bates DELG-000123.
+
+Matter codes with the wrong shape: M-2026-0145 (extra digit), M-26-014 (short year), X-2026-014 (wrong prefix).
+
+Words that only contain a keyword: Project Titanium; Titanic; Bluebirds.
+
+Dates and money: 04/11/1961; $185,000.00; 10/20/2026.
+
+CONTROL (should redact): SSN [REDACTED:SSN] and email [REDACTED:EMAIL].
+

@@ -1,0 +1,14 @@
+{
+  "name": "invoice-extract-and-review",
+  "version": "1.0.0",
+  "description": "Extracts invoices to a CSV ledger, checks the arithmetic and flags duplicates, overdue bills and changed payee accounts.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "invoices",
+    "bookkeeping",
+    "csv"
+  ]
+}

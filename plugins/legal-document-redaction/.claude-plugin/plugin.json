@@ -1,0 +1,15 @@
+{
+  "name": "legal-document-redaction",
+  "version": "1.0.0",
+  "description": "Redacts Word, PDF and text files, finds failed redactions, strips hidden data and checks the result.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "redaction",
+    "legal",
+    "pdf",
+    "word"
+  ]
+}

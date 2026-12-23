@@ -1,0 +1,26 @@
+{
+  "name": "ozymandius-skills",
+  "owner": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "description": "Document skills for AI agents, with checks that run on your own computer.",
+  "plugins": [
+    {
+      "name": "legal-document-redaction",
+      "source": "./plugins/legal-document-redaction",
+      "description": "Redacts Word, PDF and text files, finds failed redactions, strips hidden data and checks the result.",
+      "skills": [
+        "./skills/legal-document-redaction"
+      ]
+    },
+    {
+      "name": "invoice-extract-and-review",
+      "source": "./plugins/invoice-extract-and-review",
+      "description": "Extracts invoices to a CSV ledger, checks the arithmetic and flags duplicates, overdue bills and changed payee accounts.",
+      "skills": [
+        "./skills/invoice-extract-and-review"
+      ]
+    }
+  ]
+}

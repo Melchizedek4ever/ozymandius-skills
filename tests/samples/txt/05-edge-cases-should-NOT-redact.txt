@@ -1,0 +1,23 @@
+SAMPLE - FICTIONAL TEST DOCUMENT - ALL NAMES, NUMBERS AND ACCOUNTS ARE FAKE
+
+Edge Cases - Values That Should Stay
+
+This document contains values that LOOK sensitive but should NOT be redacted by Shadow Shield. Anything redacted here is a false positive (except the one control line at the end).
+
+Invalid SSNs (never issued): 000-12-3456, 666-45-1234, 912-34-5678, 123-00-4567, 123-45-0000.
+
+Bare 10-digit reference numbers (no separators): Docket ref 2125550147, invoice 6105550182.
+
+Phone-like numbers with invalid area/exchange: 112-555-0100, 212-055-0100.
+
+Card-like number that fails the Luhn check: 4111 1111 1111 1112.
+
+Case and statute numbers: Case No. 1:26-cv-04417; 42 U.S.C. 408(a)(7)(B); Bates DELG-000123.
+
+Matter codes with the wrong shape: M-2026-0145 (extra digit), M-26-014 (short year), X-2026-014 (wrong prefix).
+
+Words that only contain a keyword: Project Titanium; Titanic; Bluebirds.
+
+Dates and money: 04/11/1961; $185,000.00; 10/20/2026.
+
+CONTROL (should redact): SSN 219-09-9999 and email control@example.com.
