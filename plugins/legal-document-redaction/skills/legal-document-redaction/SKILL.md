@@ -1,6 +1,7 @@
 ---
 name: legal-document-redaction
 description: Redacts Word, PDF and text files for legal work, finds failed redactions (text still under black boxes), strips hidden data such as tracked changes, comments and metadata, swaps names for consistent stand-ins, and checks the result. Use when the user wants to redact or anonymise a document, prepare a court filing, check a redacted PDF, or scan a folder for client data.
+license: AGPL-3.0-only
 ---
 
 # Legal document redaction

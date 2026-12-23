@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Ezra Kewa
+# SPDX-License-Identifier: AGPL-3.0-only
 """Shared pieces: text blocks, refusal, and plain text files."""
 from dataclasses import dataclass
 from typing import Callable

@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Ezra Kewa
+# SPDX-License-Identifier: AGPL-3.0-only
 """Detection rules. Pure text in, spans out. Never prints or stores anything."""
 import re
 from dataclasses import dataclass, field

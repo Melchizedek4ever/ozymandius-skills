@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Ezra Kewa
+# SPDX-License-Identifier: AGPL-3.0-only
 """Read and clean text-based PDFs. Text is deleted from the page, not covered."""
 import re
 from urllib.parse import unquote

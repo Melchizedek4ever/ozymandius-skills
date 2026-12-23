@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Ezra Kewa
+# SPDX-License-Identifier: AGPL-3.0-only
 """Find, remove and verify sensitive details in Word, PDF and text files. Runs locally; no network access.
 
   redact.py scan PATH...   --rules rules.json [--mode full|court] [--masked-text DIR]

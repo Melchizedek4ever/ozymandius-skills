@@ -1,3 +1,5 @@
+# Copyright (C) 2026 Ezra Kewa
+# SPDX-License-Identifier: AGPL-3.0-only
 """Read and clean .docx files at the XML level, so text in every part of the file is covered."""
 import io
 import posixpath

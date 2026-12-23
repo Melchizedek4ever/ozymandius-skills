@@ -1,6 +1,7 @@
 ---
 name: invoice-extract-and-review
 description: Extracts structured data from PDF or image invoices, checks the arithmetic, flags duplicates, overdue and high-value invoices, and logs everything to a CSV ledger for human approval. Use when the user wants to process invoices or bills, enter them in a spreadsheet, or check them before payment.
+license: AGPL-3.0-only
 ---
 
 # Invoice extract and review

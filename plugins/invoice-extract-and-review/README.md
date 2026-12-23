@@ -22,3 +22,9 @@ Turn a folder of PDF or image invoices into a checked CSV ledger, with the ones 
 ```
 /plugin install invoice-extract-and-review --marketplace Melchizedek4ever/ozymandius-skills
 ```
+
+## Licence
+
+Copyright (C) 2026 Ezra Kewa. Licensed under the [GNU AGPL v3.0 only](LICENSE). If you share a changed version, or let people use one over a network, you must offer them its source code under the same licence.
+
+The Ozymandius and Shadow Shield names and logos are not licensed for use on other products.

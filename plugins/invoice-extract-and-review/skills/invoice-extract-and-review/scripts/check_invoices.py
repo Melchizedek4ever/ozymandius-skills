@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (C) 2026 Ezra Kewa
+# SPDX-License-Identifier: AGPL-3.0-only
 """Check extracted invoices and keep a CSV ledger. Standard library only, no network."""
 import argparse
 import csv
