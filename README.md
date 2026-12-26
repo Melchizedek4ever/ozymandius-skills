@@ -1,11 +1,12 @@
 # Ozymandius skills
 
-Document skills for AI agents. The scripts run on your own computer and make no network connections.
+Skills for AI agents. The scripts run on your own computer. The document skills make no network connections; the Clarity skill uses Clarinet and npm, which download packages.
 
 | Skill | What it does |
 |---|---|
 | [legal-document-redaction](plugins/legal-document-redaction) | Redacts Word, PDF and text files, and finds redactions that failed |
 | [invoice-extract-and-review](plugins/invoice-extract-and-review) | Turns invoices into a checked CSV ledger |
+| [clarity-framework](plugins/clarity-framework) | Builds and checks Clarity 7 smart contracts on Stacks |
 
 ## Install
 
@@ -26,12 +27,14 @@ Each skill lives in `plugins/<name>/skills/<name>/`.
 pip install -r requirements-dev.txt
 scripts/test_redaction.sh
 python3 tests/test_check_invoices.py
+python3 tests/test_clarity_framework.py
+scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh
 ```
 
 ## Licence
 
-Copyright (C) 2026 Ezra Kewa. Licensed under the [GNU AGPL v3.0 only](LICENSE). If you share a changed version, or let people use one over a network, you must offer them its source code under the same licence.
+Copyright (C) 2026 Ezra Kewa. Licensed under the [GNU AGPL v3.0 only](LICENSE). If you share a changed version, or let people use one over a network, you must offer them its source code under the same licence. The starter contracts in the Clarity skill are under the MIT licence.
 
 The Ozymandius and Shadow Shield names and logos are not licensed for use on other products.
 

@@ -1,0 +1,19 @@
+{
+  "name": "clarity-framework",
+  "version": "1.0.0",
+  "description": "Builds, checks and deploys Clarity 7 smart contracts on Stacks from tested starters, including a PoX-5 signer manager.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "clarity",
+    "stacks",
+    "bitcoin",
+    "smart-contracts",
+    "clarinet",
+    "pox-5"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

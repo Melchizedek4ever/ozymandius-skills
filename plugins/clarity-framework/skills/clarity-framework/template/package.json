@@ -1,0 +1,20 @@
+{
+  "name": "clarity-project",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "clarinet check",
+    "test": "vitest run",
+    "test:report": "vitest run -- --coverage --costs",
+    "fuzz": "rv . token invariant && rv . nft invariant && rv . vault invariant && rv . vault test && rv . signer-manager test"
+  },
+  "devDependencies": {
+    "@stacks/clarinet-sdk": "4.3.0",
+    "@stacks/rendezvous": "1.2.0",
+    "@stacks/transactions": "7.8.0",
+    "@types/node": "^24.4.0",
+    "vitest": "5.1.2",
+    "vitest-environment-clarinet": "4.0.0"
+  }
+}
