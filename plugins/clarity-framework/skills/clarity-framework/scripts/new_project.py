@@ -48,7 +48,7 @@ def main():
         sys.exit(f"clarinet new failed:\n{made.stdout}{made.stderr}")
 
     for c in chosen:
-        shutil.copy(TEMPLATE / f"contracts/{c}.clar", folder / "contracts")
+        shutil.copy(TEMPLATE / f"contracts/{c}.clar.txt", folder / f"contracts/{c}.clar")
         shutil.copy(TEMPLATE / f"tests/{c}.test.ts", folder / "tests")
     shutil.copy(TEMPLATE / "tests/helpers.ts", folder / "tests")
     shutil.copy(TEMPLATE / "LICENSE-STARTERS.md", folder)

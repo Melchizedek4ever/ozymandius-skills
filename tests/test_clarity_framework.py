@@ -34,7 +34,12 @@ class Checker(unittest.TestCase):
         return [(f["rule"], f["line"]) for f in run(self.dir)[1]]
 
     def test_starters_are_clean(self):
-        p, found = run(SKILL / "template")
+        # The package stores contracts as .clar.txt, which new_project.py renames.
+        project = self.dir / "project"
+        shutil.copytree(SKILL / "template", project)
+        for f in (project / "contracts").glob("*.clar.txt"):
+            f.rename(f.with_suffix(""))
+        p, found = run(project)
         self.assertEqual((p.returncode, found), (0, []))
 
     def test_01_version(self):
