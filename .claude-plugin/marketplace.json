@@ -4,7 +4,7 @@
     "name": "Ozymandius",
     "url": "https://ozymandius.tech"
   },
-  "description": "Document skills for AI agents, with checks that run on your own computer.",
+  "description": "Skills for AI agents: documents and smart contracts, with checks that run on your own computer.",
   "plugins": [
     {
       "name": "legal-document-redaction",
@@ -20,6 +20,14 @@
       "description": "Extracts invoices to a CSV ledger, checks the arithmetic and flags duplicates, overdue bills and changed payee accounts.",
       "skills": [
         "./skills/invoice-extract-and-review"
+      ]
+    },
+    {
+      "name": "clarity-framework",
+      "source": "./plugins/clarity-framework",
+      "description": "Builds, checks and deploys Clarity 7 smart contracts on Stacks from tested starters, including a PoX-5 signer manager.",
+      "skills": [
+        "./skills/clarity-framework"
       ]
     }
   ]

@@ -17,4 +17,23 @@ jobs:
       - run: pip install -r requirements-dev.txt
       - run: scripts/test_redaction.sh
       - run: python tests/test_check_invoices.py
+      - run: python tests/test_clarity_framework.py
       - run: scripts/build_zips.sh
+  clarity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install Clarinet
+        run: |
+          curl -sSfLO https://github.com/stx-labs/clarinet/releases/download/v4.3.0/clarinet-linux-x64-glibc.tar.gz
+          echo "ff4fd27dc7d3cd36583a290b0225cb97d1e7a1c5963591c23bb530bd7b3b0b91  clarinet-linux-x64-glibc.tar.gz" | sha256sum -c
+          sudo tar xzf clarinet-linux-x64-glibc.tar.gz -C /usr/local/bin
+      - run: python tests/test_clarity_framework.py
+      - run: scripts/test_clarity_starters.sh
