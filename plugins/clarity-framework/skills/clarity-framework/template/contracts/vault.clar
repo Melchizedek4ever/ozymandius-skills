@@ -1,5 +1,5 @@
 ;; vault: holds STX for many users and gives each one back exactly their own.
-;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.
+;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.md
 ;;
 ;; Trust model
 ;; - Only the depositor can take a deposit out, and it always goes to them.

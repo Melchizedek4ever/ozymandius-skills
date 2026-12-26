@@ -33,7 +33,7 @@ One way to build Clarity 7 smart contracts on Stacks: tested starters, fixed sec
 
 ## Licence
 
-Copyright (C) 2026 Ezra Kewa. The skill is licensed under the [GNU AGPL v3.0 only](LICENSE). The starter project in `template/` is under the [MIT licence](skills/clarity-framework/template/LICENSE-STARTERS), so you can use the contracts in your own projects, including closed ones.
+Copyright (C) 2026 Ezra Kewa. The skill is licensed under the [GNU AGPL v3.0 only](LICENSE). The starter project in `template/` is under the [MIT licence](skills/clarity-framework/template/LICENSE-STARTERS.md), so you can use the contracts in your own projects, including closed ones.
 
 The staking test setup follows the approach of [stx-labs/signer-managers](https://github.com/stx-labs/signer-managers) (MIT). Not affiliated with Stacks Labs or the Stacks Foundation.
 

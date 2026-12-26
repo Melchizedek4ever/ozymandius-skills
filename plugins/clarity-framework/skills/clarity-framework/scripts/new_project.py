@@ -51,7 +51,7 @@ def main():
         shutil.copy(TEMPLATE / f"contracts/{c}.clar", folder / "contracts")
         shutil.copy(TEMPLATE / f"tests/{c}.test.ts", folder / "tests")
     shutil.copy(TEMPLATE / "tests/helpers.ts", folder / "tests")
-    shutil.copy(TEMPLATE / "LICENSE-STARTERS", folder)
+    shutil.copy(TEMPLATE / "LICENSE-STARTERS.md", folder)
 
     # Keep only the manifest sections the chosen contracts need.
     drop = {f"[contracts.{c}]" for c in FUZZ if c not in chosen}

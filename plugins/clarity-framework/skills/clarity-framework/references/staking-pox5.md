@@ -1,6 +1,6 @@
 # Staking with PoX-5
 
-Sources: docs.stacks.co staking pages, `pox-5.clar` at stacks-core 4.1.0, and the live contracts on both networks, read 26 December 2026.
+Sources: docs.stacks.co staking pages, `pox-5.clar` at stacks-core 4.1.0, the live contracts on both networks, and docs.hiro.so, read 26 December 2026.
 
 **Check first.** Fetch https://docs.stacks.co/operate/staking-stx.md and https://docs.stacks.co/learn/bitcoin-staking.md before writing staking code. If they name a version newer than PoX-5, stop and tell the user this page is out of date.
 
@@ -46,6 +46,21 @@ Change `STARTING_FEE_BIPS` before deploying. It cannot go up afterwards.
 6. After each payout point (two per cycle), someone calls `calculate-rewards` on `pox-5` if nobody has, then `pull-rewards`, then `pay-staker` for each staker. Anyone can call all three.
 
 Rounding can leave a few sats in `owed-to-stakers` that nobody can claim. That is expected, and the owner cannot take them.
+
+## Watching a pool
+
+Hiro's API shows staking data without a key, up to 150 requests a minute. These only read, so they are safe to call. Base address: `https://api.hiro.so/extended/v3`.
+
+| Path | Shows |
+|---|---|
+| `/staking/cycles/current` | Cycle number, and when the prepare phase starts |
+| `/staking/signers/{manager}` | Whether a manager is registered. 404 means it is not |
+| `/staking/signers/{manager}/stakers` | Who stakes with it. Use this for the `pay-staker` list |
+| `/principals/{address}/staking` | One staker's locked STX, and rewards earned and claimed |
+
+`{manager}` is the full contract address with its name. Long lists come in pages: pass `cursor.next` back as `cursor`. The contract decides what is owed, so check `get-payable` before paying.
+
+Some guides on docs.hiro.so still describe PoX-4. Do not copy contract code from them without running the checks.
 
 ## Rules for any signer manager
 

@@ -1,5 +1,5 @@
 ;; nft: a SIP-009 collection with a fixed maximum size.
-;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.
+;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.md
 ;;
 ;; Trust model
 ;; - The owner can mint up to MAX_TOKENS and change the metadata link until

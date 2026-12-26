@@ -1,5 +1,5 @@
 ;; token: a SIP-010 fungible token with a fixed maximum supply.
-;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.
+;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.md
 ;;
 ;; Trust model
 ;; - The owner can mint up to MAX_SUPPLY and change the metadata link.

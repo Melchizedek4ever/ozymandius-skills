@@ -1,5 +1,5 @@
 ;; signer-manager: a small PoX-5 staking pool for STX-only stakers.
-;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.
+;; Copyright (C) 2026 Ezra Kewa. MIT licence, see LICENSE-STARTERS.md
 ;;
 ;; UNAUDITED STARTER. Have it reviewed before real stakers rely on it. Most
 ;; operators should deploy the audited reference, signer-manager-v2, instead.
