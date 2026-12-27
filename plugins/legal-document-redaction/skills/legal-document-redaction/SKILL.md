@@ -19,7 +19,7 @@ Make a clean copy of each document, prove the details are gone, and tell the use
 
 ## 1. Setup
 
-Needs Python 3.9+ and two packages. Ask before installing: `python3 -m pip install "pymupdf==1.26.7" lxml`. Keep that version: some later ones move nearby text, and the script refuses to redact PDFs with them. The script makes no network connections.
+Needs Python 3.10+ and two packages. Ask before installing: `python3 -m pip install "pymupdf==1.26.7" lxml`. Keep that version: some later ones move nearby text, and the script refuses to redact PDFs with them. The script makes no network connections.
 
 ## 2. Agree what to remove
 

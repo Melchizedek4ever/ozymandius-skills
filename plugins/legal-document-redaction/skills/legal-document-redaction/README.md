@@ -9,7 +9,7 @@ Redact Word, PDF and text files, and check that the details are really gone.
 - Ranks a whole folder by risk
 - Writes a report and log that never repeat the removed values
 
-**Install:** `python3 -m pip install "pymupdf==1.26.7" lxml` (Python 3.9+). PyMuPDF is separate software under the AGPL or a commercial licence.
+**Install:** `python3 -m pip install "pymupdf==1.26.7" lxml` (Python 3.10+). PyMuPDF is separate software under the AGPL or a commercial licence.
 
 **Try:** "Check whether the redactions in this PDF really work" or "Redact this folder for a federal court filing."
 
