@@ -1,6 +1,6 @@
 {
   "name": "roblox-chat-update-checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Finds the code in a Roblox game that Roblox's required 2027 chat change will break, and what to use instead.",
   "author": {
     "name": "Ozymandius",
