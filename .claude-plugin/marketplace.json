@@ -45,6 +45,14 @@
       "skills": [
         "./skills/dress-hair-match"
       ]
+    },
+    {
+      "name": "will-it-fit",
+      "source": "./plugins/will-it-fit",
+      "description": "Works out which clothing size to buy by comparing your measurements with each brand's size chart.",
+      "skills": [
+        "./skills/will-it-fit"
+      ]
     }
   ]
 }
