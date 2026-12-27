@@ -5,6 +5,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | Skill | What it does |
 |---|---|
 | [legal-document-redaction](plugins/legal-document-redaction) | Redacts Word, PDF and text files, and finds redactions that failed |
+| [share-ready](plugins/share-ready) | Cleans hidden data from Word and PDF files, compares versions, joins, splits and numbers PDFs |
 | [invoice-extract-and-review](plugins/invoice-extract-and-review) | Turns invoices into a checked CSV ledger |
 | [clarity-framework](plugins/clarity-framework) | Builds and checks Clarity 7 smart contracts on Stacks |
 
@@ -21,11 +22,12 @@ Claude Code:
 
 ## Development
 
-Each skill lives in `plugins/<name>/skills/<name>/`.
+Each skill lives in `plugins/<name>/skills/<name>/`. Three scripts are shared by the redaction and Share-Ready skills. Edit them in the redaction skill, then copy them over: a test fails if they differ.
 
 ```
 pip install -r requirements-dev.txt
 scripts/test_redaction.sh
+scripts/test_share_ready.sh
 python3 tests/test_check_invoices.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
