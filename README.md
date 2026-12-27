@@ -1,6 +1,6 @@
 # Ozymandius skills
 
-Skills for AI agents. The scripts run on your own computer. The document skills make no network connections; the Clarity skill uses Clarinet and npm, which download packages. The YouTube skill can fetch your public channel feed.
+Skills for AI agents. The scripts run on your own computer. The document skills make no network connections; the Clarity skill uses Clarinet and npm, which download packages. The YouTube skill can fetch your public channel feed. The Geo skill reads public bounties and the source pages in your draft.
 
 | Skill | What it does |
 |---|---|
@@ -12,6 +12,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [will-it-fit](plugins/will-it-fit) | Picks a clothing size by comparing your measurements with size charts |
 | [skincare-compare](plugins/skincare-compare) | Compares skincare by ingredients and price, and filters out what you avoid |
 | [channel-sameness-check](plugins/channel-sameness-check) | Finds YouTube videos that look made from one template |
+| [geo-bounty-helper](plugins/geo-bounty-helper) | Finds Geo knowledge graph bounties and checks a draft before you submit it |
 
 ## Install
 
@@ -37,6 +38,7 @@ python3 tests/test_dress_hair_match.py
 python3 tests/test_will_it_fit.py
 python3 tests/test_skincare_compare.py
 python3 tests/test_channel_sameness.py
+python3 tests/test_geo_bounty.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh
@@ -44,7 +46,7 @@ scripts/build_zips.sh
 
 ## Licence
 
-Copyright (C) 2026 Ezra Kewa. Licensed under the [GNU AGPL v3.0 only](LICENSE). If you share a changed version, or let people use one over a network, you must offer them its source code under the same licence. The starter contracts in the Clarity skill are under the MIT licence.
+Copyright (C) 2026 Ezra Kewa. Licensed under the [GNU AGPL v3.0 only](LICENSE). If you share a changed version, or let people use one over a network, you must offer them its source code under the same licence. The starter contracts in the Clarity skill are under the MIT licence, and so are Geo's own guides in the Geo skill.
 
 The Ozymandius and Shadow Shield names and logos are not licensed for use on other products.
 

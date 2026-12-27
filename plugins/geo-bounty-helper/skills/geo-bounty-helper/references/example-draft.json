@@ -1,0 +1,77 @@
+{
+ "items": [
+  {
+   "name": "Akosombo Dam",
+   "aliases": [],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Akosombo_Dam"
+   ],
+   "photo": "akosombo.jpg",
+   "properties": {
+    "Country": "Ghana",
+    "Opening date": "1965",
+    "Height": "114"
+   }
+  },
+  {
+   "name": "Hoover Dam",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hoover_Dam"
+   ],
+   "photo": "hoover.jpg",
+   "properties": {
+    "Country": "United States",
+    "Opening date": "1936",
+    "Height": "221"
+   }
+  },
+  {
+   "name": "Kariba Dam",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kariba_Dam"
+   ],
+   "photo": "",
+   "properties": {
+    "Country": "Zambia and Zimbabwe",
+    "Opening date": "1959",
+    "Height": "128 m"
+   }
+  },
+  {
+   "name": "Itaipu Dam, main spillway record",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Itaipu_Dam"
+   ],
+   "photo": "itaipu.jpg",
+   "properties": {
+    "Country": "Brazil and Paraguay",
+    "Opening date": "1984",
+    "Height": "196"
+   }
+  },
+  {
+   "name": "Aswan High Dam",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hoover_Dam"
+   ],
+   "photo": "aswan.jpg",
+   "properties": {
+    "Country": "Egypt",
+    "Opening date": "1970",
+    "Height": ""
+   }
+  },
+  {
+   "name": "Hoover Dam",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hoover_Dam"
+   ],
+   "photo": "hoover2.jpg",
+   "properties": {
+    "Country": "United States",
+    "Opening date": "TBD",
+    "Height": "221"
+   }
+  }
+ ]
+}

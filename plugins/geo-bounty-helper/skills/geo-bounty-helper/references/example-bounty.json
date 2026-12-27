@@ -1,0 +1,28 @@
+{
+ "bountyId": "made-up-example",
+ "spaceName": "Example",
+ "targetTypeName": "Dam",
+ "minEntities": 8,
+ "requiredProperties": [
+  {
+   "name": "Country",
+   "valueType": "Reference",
+   "required": true,
+   "resolutionStatus": "resolved"
+  },
+  {
+   "name": "Opening date",
+   "valueType": "Date",
+   "required": true,
+   "resolutionStatus": "resolved"
+  },
+  {
+   "name": "Height",
+   "valueType": "Decimal",
+   "required": true,
+   "resolutionStatus": "resolved"
+  }
+ ],
+ "requirePhoto": true,
+ "requireCitations": true
+}

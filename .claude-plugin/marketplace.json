@@ -69,6 +69,14 @@
       "skills": [
         "./skills/channel-sameness-check"
       ]
+    },
+    {
+      "name": "geo-bounty-helper",
+      "source": "./plugins/geo-bounty-helper",
+      "description": "Finds open Geo bounties, connects your agent to the Geo knowledge graph safely, and checks a draft's sources and fields before you submit.",
+      "skills": [
+        "./skills/geo-bounty-helper"
+      ]
     }
   ]
 }
