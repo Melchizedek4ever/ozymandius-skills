@@ -8,6 +8,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [share-ready](plugins/share-ready) | Cleans hidden data from Word and PDF files, compares versions, joins, splits and numbers PDFs |
 | [invoice-extract-and-review](plugins/invoice-extract-and-review) | Turns invoices into a checked CSV ledger |
 | [clarity-framework](plugins/clarity-framework) | Builds and checks Clarity 7 smart contracts on Stacks |
+| [dress-hair-match](plugins/dress-hair-match) | Suggests hairstyles for a dress, with a sketched lookbook |
 
 ## Install
 
@@ -29,6 +30,7 @@ pip install -r requirements-dev.txt
 scripts/test_redaction.sh
 scripts/test_share_ready.sh
 python3 tests/test_check_invoices.py
+python3 tests/test_dress_hair_match.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh
