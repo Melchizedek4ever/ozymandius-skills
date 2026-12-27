@@ -4,7 +4,7 @@
     "name": "Ozymandius",
     "url": "https://ozymandius.tech"
   },
-  "description": "Skills for AI agents: documents and smart contracts, with checks that run on your own computer.",
+  "description": "Skills for AI agents: documents, smart contracts and style, with scripts that run on your own computer.",
   "plugins": [
     {
       "name": "legal-document-redaction",
@@ -36,6 +36,14 @@
       "description": "Checks and cleans hidden data in Word and PDF files, compares versions, and merges, splits and numbers PDFs.",
       "skills": [
         "./skills/share-ready"
+      ]
+    },
+    {
+      "name": "dress-hair-match",
+      "source": "./plugins/dress-hair-match",
+      "description": "Suggests hairstyles that suit a dress and your own hair, with a sketched lookbook, steps and wording for your stylist.",
+      "skills": [
+        "./skills/dress-hair-match"
       ]
     }
   ]
