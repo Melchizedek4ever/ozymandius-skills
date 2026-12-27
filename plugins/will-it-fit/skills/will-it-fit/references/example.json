@@ -1,0 +1,22 @@
+{
+ "garment": "dress",
+ "unit": "cm",
+ "fit": "regular",
+ "stretch": "none",
+ "you": {"bust": 96, "waist": 78, "hip": 104},
+ "brands": [
+  {"name": "Brand A", "item": "Satin midi dress", "chart": "body", "sizes": [
+   {"size": "S", "bust": [84, 88], "waist": [66, 70], "hip": [92, 96]},
+   {"size": "M", "bust": [89, 94], "waist": [71, 76], "hip": [97, 102]},
+   {"size": "L", "bust": [95, 100], "waist": [77, 82], "hip": [103, 108]}]},
+  {"name": "Brand B", "item": "Linen dress", "chart": "body", "unit": "in", "sizes": [
+   {"size": "8", "bust": 35, "waist": 28, "hip": 38},
+   {"size": "10", "bust": 36, "waist": 29, "hip": 39},
+   {"size": "12", "bust": 37.5, "waist": 30.5, "hip": 40.5},
+   {"size": "14", "bust": 39, "waist": 32, "hip": 42}]},
+  {"name": "Brand C", "item": "Jersey wrap dress", "chart": "garment", "flat": true, "stretch": "high", "sizes": [
+   {"size": "38", "bust": 45, "waist": 37, "hip": 49},
+   {"size": "40", "bust": 47, "waist": 39, "hip": 51},
+   {"size": "42", "bust": 49.5, "waist": 41.5, "hip": 53.5}]}
+ ]
+}

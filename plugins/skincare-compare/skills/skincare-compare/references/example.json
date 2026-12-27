@@ -1,0 +1,10 @@
+{
+ "currency": "£",
+ "avoid": ["fragrance", "drying alcohol"],
+ "products": [
+  {"name": "Serum A", "price": 62, "size": 30, "unit": "ml", "ingredients": "Aqua, Niacinamide, Glycerin, Butylene Glycol, Sodium Hyaluronate, Panthenol, Phenoxyethanol, Xanthan Gum, Parfum, Linalool, Limonene"},
+  {"name": "Serum B", "price": 9.5, "size": 30, "unit": "ml", "stated_percent": {"Niacinamide": 10}, "ingredients": "Water, Niacinamide, Glycerin, Butylene Glycol, Panthenol, Sodium Hyaluronate, Xanthan Gum, Phenoxyethanol, Ethylhexylglycerin"},
+  {"name": "Serum C", "price": 18, "size": 1, "unit": "fl oz", "ingredients": "Aqua/Water/Eau, Alcohol Denat., Propanediol, Phenoxyethanol, Niacinamide, Lavandula Angustifolia (Lavender) Oil, Cetearyl Alcohol"},
+  {"name": "My night cream", "owned": true, "ingredients": "Aqua, Glycerin, Caprylic/Capric Triglyceride, Cetearyl Alcohol, Niacinamide, Ceramide NP, Retinol, Phenoxyethanol"}
+ ]
+}

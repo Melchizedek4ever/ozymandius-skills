@@ -45,6 +45,22 @@
       "skills": [
         "./skills/dress-hair-match"
       ]
+    },
+    {
+      "name": "will-it-fit",
+      "source": "./plugins/will-it-fit",
+      "description": "Works out which clothing size to buy by comparing your measurements with each brand's size chart.",
+      "skills": [
+        "./skills/will-it-fit"
+      ]
+    },
+    {
+      "name": "skincare-compare",
+      "source": "./plugins/skincare-compare",
+      "description": "Compares skincare by ingredient list and price, and finds ingredients you avoid even under another name.",
+      "skills": [
+        "./skills/skincare-compare"
+      ]
     }
   ]
 }
