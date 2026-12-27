@@ -21,10 +21,6 @@ Redact Word, PDF and text files, and check that the details are really gone.
 - The script works on your computer. The AI agent sees the script's masked results, and a masked copy if you allow it. Anything you paste or upload into a chat reaches your AI provider.
 - This is not legal advice and does not guarantee compliance with any rule.
 
-## From the same maker
-
-[Shadow Shield](https://ozymandius.tech/shadow-shield/) is a browser extension for law firms. It helps stop client details being pasted into public AI tools and keeps an audit log. Made by Ozymandius.
-
 ## Install in Claude Code
 
 ```
@@ -35,4 +31,4 @@ Redact Word, PDF and text files, and check that the details are really gone.
 
 Copyright (C) 2026 Ezra Kewa. Licensed under the [GNU AGPL v3.0 only](LICENSE). If you share a changed version, or let people use one over a network, you must offer them its source code under the same licence.
 
-The Ozymandius and Shadow Shield names and logos are not licensed for use on other products.
+The Ozymandius name and logo are not licensed for use on other products.

@@ -20,7 +20,3 @@ Redact Word, PDF and text files, and check that the details are really gone.
 - It finds only the names you list, plus hints. A person must read every clean file before it is filed or shared.
 - The script works on your computer. The AI agent sees the script's masked results, and a masked copy if you allow it. Anything you paste or upload into a chat reaches your AI provider.
 - This is not legal advice and does not guarantee compliance with any rule.
-
-## From the same maker
-
-[Shadow Shield](https://ozymandius.tech/shadow-shield/) is a browser extension for law firms. It helps stop client details being pasted into public AI tools and keeps an audit log. Made by Ozymandius.
