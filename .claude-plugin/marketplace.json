@@ -61,6 +61,14 @@
       "skills": [
         "./skills/fragrance-label-check"
       ]
+    },
+    {
+      "name": "skincare-compare",
+      "source": "./plugins/skincare-compare",
+      "description": "Compares skincare by ingredient list and price, and finds ingredients you avoid even under another name.",
+      "skills": [
+        "./skills/skincare-compare"
+      ]
     }
   ]
 }

@@ -1,0 +1,18 @@
+{
+  "name": "skincare-compare",
+  "version": "1.0.0",
+  "description": "Compares skincare by ingredient list and price, and finds ingredients you avoid even under another name.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "skincare",
+    "ingredients",
+    "inci",
+    "fragrance free",
+    "beauty"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}
