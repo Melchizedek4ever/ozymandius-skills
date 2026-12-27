@@ -1,0 +1,20 @@
+{
+  "name": "office-accessibility-check",
+  "version": "1.0.0",
+  "description": "Finds accessibility barriers in Word and PowerPoint files, explains them plainly, and fixes a copy.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "accessibility",
+    "word",
+    "powerpoint",
+    "alt text",
+    "wcag",
+    "ada title ii",
+    "teachers"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}
