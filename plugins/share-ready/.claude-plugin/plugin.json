@@ -1,0 +1,18 @@
+{
+  "name": "share-ready",
+  "version": "1.0.0",
+  "description": "Checks and cleans hidden data in Word and PDF files, compares versions, and merges, splits and numbers PDFs.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "metadata",
+    "compare",
+    "pdf",
+    "word",
+    "bates"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

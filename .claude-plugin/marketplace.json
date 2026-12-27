@@ -29,6 +29,14 @@
       "skills": [
         "./skills/clarity-framework"
       ]
+    },
+    {
+      "name": "share-ready",
+      "source": "./plugins/share-ready",
+      "description": "Checks and cleans hidden data in Word and PDF files, compares versions, and merges, splits and numbers PDFs.",
+      "skills": [
+        "./skills/share-ready"
+      ]
     }
   ]
 }
