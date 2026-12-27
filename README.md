@@ -13,6 +13,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [skincare-compare](plugins/skincare-compare) | Compares skincare by ingredients and price, and filters out what you avoid |
 | [channel-sameness-check](plugins/channel-sameness-check) | Finds YouTube videos that look made from one template |
 | [geo-grounded-facts](plugins/geo-grounded-facts) | Looks up facts in the Geo knowledge graph and shows their sources |
+| [roblox-chat-update-checker](plugins/roblox-chat-update-checker) | Finds code that Roblox's 2027 chat change will break |
 
 ## Install
 
@@ -39,6 +40,7 @@ python3 tests/test_will_it_fit.py
 python3 tests/test_skincare_compare.py
 python3 tests/test_channel_sameness.py
 python3 tests/test_geo_facts.py
+python3 tests/test_roblox_chat.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh

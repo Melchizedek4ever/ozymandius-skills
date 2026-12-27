@@ -1,0 +1,18 @@
+{
+  "name": "roblox-chat-update-checker",
+  "version": "1.0.0",
+  "description": "Finds the code in a Roblox game that Roblox's required 2027 chat change will break, and what to use instead.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "roblox",
+    "luau",
+    "textchatservice",
+    "platform-integrated chat",
+    "game development"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

@@ -23,6 +23,7 @@ jobs:
       - run: python tests/test_skincare_compare.py
       - run: python tests/test_channel_sameness.py
       - run: python tests/test_geo_facts.py
+      - run: python tests/test_roblox_chat.py
       - run: python tests/test_clarity_framework.py
       - run: scripts/build_zips.sh
   clarity:
