@@ -77,6 +77,14 @@
       "skills": [
         "./skills/geo-grounded-facts"
       ]
+    },
+    {
+      "name": "roblox-chat-update-checker",
+      "source": "./plugins/roblox-chat-update-checker",
+      "description": "Finds the code in a Roblox game that Roblox's required 2027 chat change will break, and what to use instead.",
+      "skills": [
+        "./skills/roblox-chat-update-checker"
+      ]
     }
   ]
 }
