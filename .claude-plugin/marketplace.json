@@ -69,6 +69,14 @@
       "skills": [
         "./skills/channel-sameness-check"
       ]
+    },
+    {
+      "name": "geo-grounded-facts",
+      "source": "./plugins/geo-grounded-facts",
+      "description": "Looks up facts in the Geo knowledge graph and answers with sources, or says plainly that Geo does not have it.",
+      "skills": [
+        "./skills/geo-grounded-facts"
+      ]
     }
   ]
 }
