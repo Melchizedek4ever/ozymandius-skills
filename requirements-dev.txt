@@ -2,3 +2,4 @@ pymupdf==1.26.7
 lxml
 python-docx
 pypdf
+pillow

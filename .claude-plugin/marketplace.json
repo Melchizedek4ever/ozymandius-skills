@@ -61,6 +61,14 @@
       "skills": [
         "./skills/skincare-compare"
       ]
+    },
+    {
+      "name": "channel-sameness-check",
+      "source": "./plugins/channel-sameness-check",
+      "description": "Compares a YouTube channel's scripts, titles and thumbnails, and shows which videos look made from one template.",
+      "skills": [
+        "./skills/channel-sameness-check"
+      ]
     }
   ]
 }

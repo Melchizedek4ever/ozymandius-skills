@@ -1,6 +1,6 @@
 # Ozymandius skills
 
-Skills for AI agents. The scripts run on your own computer. The document skills make no network connections; the Clarity skill uses Clarinet and npm, which download packages.
+Skills for AI agents. The scripts run on your own computer. The document skills make no network connections; the Clarity skill uses Clarinet and npm, which download packages. The YouTube skill can fetch your public channel feed.
 
 | Skill | What it does |
 |---|---|
@@ -11,6 +11,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [dress-hair-match](plugins/dress-hair-match) | Suggests hairstyles for a dress, with a sketched lookbook |
 | [will-it-fit](plugins/will-it-fit) | Picks a clothing size by comparing your measurements with size charts |
 | [skincare-compare](plugins/skincare-compare) | Compares skincare by ingredients and price, and filters out what you avoid |
+| [channel-sameness-check](plugins/channel-sameness-check) | Finds YouTube videos that look made from one template |
 
 ## Install
 
@@ -35,6 +36,7 @@ python3 tests/test_check_invoices.py
 python3 tests/test_dress_hair_match.py
 python3 tests/test_will_it_fit.py
 python3 tests/test_skincare_compare.py
+python3 tests/test_channel_sameness.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh

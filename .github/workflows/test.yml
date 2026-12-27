@@ -21,6 +21,7 @@ jobs:
       - run: python tests/test_dress_hair_match.py
       - run: python tests/test_will_it_fit.py
       - run: python tests/test_skincare_compare.py
+      - run: python tests/test_channel_sameness.py
       - run: python tests/test_clarity_framework.py
       - run: scripts/build_zips.sh
   clarity:
