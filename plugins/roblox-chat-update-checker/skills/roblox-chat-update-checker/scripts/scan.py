@@ -133,6 +133,11 @@ def scan_source(name, src, off=False):
     return list(found.values()), commands
 
 
+def is_roblox(path):
+    with path.open("rb") as f:
+        return f.read(7) == b"<roblox"
+
+
 def from_xml(path):
     """Scripts and chat settings from a Roblox XML place or model."""
     raw = path.read_bytes()
@@ -170,7 +175,7 @@ def collect(paths):
             name, end = p.relative_to(given).as_posix() if given.is_dir() else p.name, p.suffix.lower()
             if end in CODE:
                 scripts.append((name, p.read_text("utf-8", "replace"), False))
-            elif end in XML:
+            elif end in XML or (not given.is_dir() and is_roblox(p)):
                 try:
                     got, extra = from_xml(p)
                 except ValueError as err:

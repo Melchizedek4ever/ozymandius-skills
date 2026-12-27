@@ -22,7 +22,7 @@ Any of these work:
 python3 scripts/scan.py MyGame.rbxlx --out chat-report.html
 ```
 
-Needs Python 3.9+ and nothing else. It never runs game code, changes files or goes online. To see a sample, scan `references/example-game`.
+Needs Python 3.9+ and nothing else. It never runs game code, changes files or goes online. To see a sample, scan `references/example-game.txt`.
 
 Levels: `breaks`, on Roblox's list of code that stops working; `old`, from the chat system before TextChatService; `check`, someone must look.
 

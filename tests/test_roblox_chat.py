@@ -87,7 +87,7 @@ class T(unittest.TestCase):
         p = subprocess.run([sys.executable, S / "scripts/scan.py", "nope.lua"], capture_output=True, text=True); self.assertEqual((p.returncode, "Traceback" in p.stderr), (1, False))
 
     def test_example_game(self):
-        r = scan.run([S / "references/example-game"]); seen = {f["rule"] for f in r["findings"]}
+        r = scan.run([S / "references/example-game.txt"]); seen = {f["rule"] for f in r["findings"]}
         self.assertEqual({k for k, v in scan.RULES.items() if v[0] == "breaks"} - seen, set())
         self.assertFalse([f for f in r["findings"] if "Hud" in f["script"]]); self.assertEqual(r["commands_spotted"], ["/speed", ";bring", ";kick"])
 

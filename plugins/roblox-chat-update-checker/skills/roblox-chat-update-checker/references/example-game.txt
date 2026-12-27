@@ -1,0 +1,92 @@
+<roblox version="4">
+<Item class="TextChatService"><Properties><string name="Name">TextChatService</string><token name="ChatVersion">1</token><token name="PlatformIntegratedChat">0</token></Properties>
+</Item>
+<Item class="ServerScriptService"><Properties><string name="Name">ServerScriptService</string></Properties>
+<Item class="Script"><Properties><string name="Name">AdminCommands</string><ProtectedString name="Source"><![CDATA[-- Made-up example. Admin commands typed in chat, the old way.
+local Players = game:GetService("Players")
+local ADMINS = { [1] = true }
+
+local function run(player, message)
+	if not ADMINS[player.UserId] then return end
+	local words = string.split(message, " ")
+	if words[1] == ";kick" then
+		local target = Players:FindFirstChild(words[2] or "")
+		if target then target:Kick("Removed by an admin") end
+	elseif words[1] == ";bring" then
+		local target = Players:FindFirstChild(words[2] or "")
+		if target and target.Character and player.Character then
+			target.Character:PivotTo(player.Character:GetPivot())
+		end
+	elseif words[1] == "/speed" then
+		player.Character.Humanoid.WalkSpeed = math.clamp(tonumber(words[2]) or 16, 0, 60)
+	end
+end
+
+Players.PlayerAdded:Connect(function(player)
+	player.Chatted:Connect(function(message)
+		run(player, message)
+	end)
+end)
+]]></ProtectedString></Properties></Item>
+<Item class="Script"><Properties><string name="Name">ShopSigns</string><ProtectedString name="Source"><![CDATA[-- Made-up example. Players can write on their shop sign. There is no time limit.
+local TextService = game:GetService("TextService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+ReplicatedStorage.SetSign.OnServerEvent:Connect(function(player, text)
+	local ok, result = pcall(function()
+		return TextService:FilterStringAsync(text, player.UserId):GetNonChatStringForBroadcastAsync()
+	end)
+	if ok then
+		workspace.Signs[player.Name].Board.Label.Text = result
+	end
+end)
+]]></ProtectedString></Properties></Item>
+</Item>
+<Item class="StarterGui"><Properties><string name="Name">StarterGui</string></Properties>
+<Item class="LocalScript"><Properties><string name="Name">ChatTags</string><ProtectedString name="Source"><![CDATA[-- Made-up example. Adds a VIP tag in front of names.
+local Players = game:GetService("Players")
+local TextChatService = game:GetService("TextChatService")
+
+TextChatService.OnIncomingMessage = function(message: TextChatMessage)
+	local properties = Instance.new("TextChatMessageProperties")
+	local player = message.TextSource and Players:GetPlayerByUserId(message.TextSource.UserId)
+	if player and player:GetAttribute("VIP") then
+		properties.PrefixText = "<font color='#F5CD30'>[VIP]</font> " .. message.PrefixText
+	end
+	return properties
+end
+]]></ProtectedString></Properties></Item>
+<Item class="LocalScript"><Properties><string name="Name">PhoneChat</string><ProtectedString name="Source"><![CDATA[-- Made-up example. A phone screen that draws its own messages.
+local TextChatService = game:GetService("TextChatService")
+local phone = script.Parent
+local channel = TextChatService:WaitForChild("TextChannels"):WaitForChild("Phone")
+
+channel.MessageReceived:Connect(function(message)
+	local bubble = phone.Template:Clone()
+	bubble.Text = message.Text
+	bubble.Parent = phone.Messages
+end)
+
+phone.Send.Activated:Connect(function()
+	channel:SendAsync(phone.Input.Text)
+end)
+]]></ProtectedString></Properties></Item>
+<Item class="LocalScript"><Properties><string name="Name">QuickChat</string><ProtectedString name="Source"><![CDATA[-- Made-up example. A wheel of ready-made phrases.
+local TextChatService = game:GetService("TextChatService")
+local general = TextChatService:WaitForChild("TextChannels"):WaitForChild("RBXGeneral")
+
+for _, button in script.Parent.Wheel:GetChildren() do
+	if button:IsA("TextButton") then
+		button.Activated:Connect(function()
+			general:SendAsync(button.Text)
+		end)
+	end
+end
+]]></ProtectedString></Properties></Item>
+<Item class="LocalScript"><Properties><string name="Name">Hud</string><ProtectedString name="Source"><![CDATA[-- Made-up example. Not affected: ordinary labels also use .Text.
+local message = script.Parent.Message
+message.Text = "Welcome!"
+print(message.Text)
+]]></ProtectedString></Properties></Item>
+</Item>
+</roblox>
