@@ -113,7 +113,7 @@ def literal(value):
 
 
 def cards(text):
-    """Card numbers: 13-19 digits passing the Luhn check, aligned to whole digit groups (same rule as Shadow Shield)."""
+    """Card numbers: 13-19 digits passing the Luhn check, aligned to whole digit groups."""
     found, near = [], []
     for run in DIGIT_RUN.finditer(text):
         groups = [(run.start() + g.start(), run.start() + g.end(), g.group()) for g in re.finditer(r"\d+", run.group())]
