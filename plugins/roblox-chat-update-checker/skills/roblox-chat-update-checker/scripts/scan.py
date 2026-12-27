@@ -230,6 +230,7 @@ def main():
     ap.add_argument("--out", help="also write an HTML report here")
     ap.add_argument("--limit", type=int, default=60, help="most findings to print (the report shows all)")
     a = ap.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows may otherwise fail on non-Latin text
     try:
         r = run(a.paths)
         if a.out:
