@@ -1,0 +1,18 @@
+{
+  "name": "fragrance-label-check",
+  "version": "1.0.0",
+  "description": "Checks a cosmetic label against the EU fragrance allergen rules, using the amounts in the finished product.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "cosmetics",
+    "eu regulation",
+    "fragrance allergens",
+    "inci",
+    "label"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

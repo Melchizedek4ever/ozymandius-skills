@@ -10,6 +10,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [clarity-framework](plugins/clarity-framework) | Builds and checks Clarity 7 smart contracts on Stacks |
 | [dress-hair-match](plugins/dress-hair-match) | Suggests hairstyles for a dress, with a sketched lookbook |
 | [will-it-fit](plugins/will-it-fit) | Picks a clothing size by comparing your measurements with size charts |
+| [fragrance-label-check](plugins/fragrance-label-check) | Checks cosmetic labels against the EU fragrance allergen rules |
 
 ## Install
 
@@ -33,6 +34,7 @@ scripts/test_share_ready.sh
 python3 tests/test_check_invoices.py
 python3 tests/test_dress_hair_match.py
 python3 tests/test_will_it_fit.py
+python3 tests/test_fragrance_label_check.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh

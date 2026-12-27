@@ -53,6 +53,14 @@
       "skills": [
         "./skills/will-it-fit"
       ]
+    },
+    {
+      "name": "fragrance-label-check",
+      "source": "./plugins/fragrance-label-check",
+      "description": "Checks a cosmetic label against the EU fragrance allergen rules, using the amounts in the finished product.",
+      "skills": [
+        "./skills/fragrance-label-check"
+      ]
     }
   ]
 }
