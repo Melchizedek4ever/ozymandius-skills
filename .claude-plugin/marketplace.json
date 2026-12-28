@@ -93,6 +93,14 @@
       "skills": [
         "./skills/office-accessibility-check"
       ]
+    },
+    {
+      "name": "credit-card-rewards-advisor",
+      "source": "./plugins/credit-card-rewards-advisor",
+      "description": "Works out which credit cards, points and miles are worth it for one person, in the US or elsewhere, with sums that can be checked.",
+      "skills": [
+        "./skills/credit-card-rewards-advisor"
+      ]
     }
   ]
 }

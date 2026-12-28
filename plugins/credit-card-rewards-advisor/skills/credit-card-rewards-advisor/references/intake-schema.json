@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rewards intake profile",
+  "description": "What to know about the person. Leave a field out if it is not known yet. Use \"declined\" where allowed if they would rather not say. Never store card numbers, logins, tax or identity numbers.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "residence": {"type": "string", "pattern": "^[A-Z]{2}$", "description": "Country they live in, as a two-letter code such as US, GB or GH"},
+    "card_countries": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[A-Z]{2}$"}, "description": "Countries where they hold, or could be approved for, cards"},
+    "tax_countries": {"type": "array", "items": {"type": "string", "pattern": "^[A-Z]{2}$"}, "description": "Only if they raise tax or live across borders"},
+    "home_currency": {"type": "string", "pattern": "^[A-Z]{3}$", "description": "Currency most spending is in. All results are given in it."},
+    "spend": {
+      "type": "array", "minItems": 1, "description": "Spending in a normal year that could go on a card",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["bucket", "annual"],
+        "properties": {
+          "bucket": {"type": "string", "description": "Such as groceries, dining, rent, travel abroad, everything else"},
+          "annual": {"type": "number", "minimum": 0, "description": "In this bucket's currency"},
+          "currency": {"type": "string", "pattern": "^[A-Z]{3}$", "description": "If it is not the home currency"}
+        }
+      }
+    },
+    "existing_cards": {
+      "type": "array", "description": "An empty list means they have none",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["name"],
+        "properties": {
+          "name": {"type": "string"},
+          "country": {"type": "string", "pattern": "^[A-Z]{2}$"},
+          "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+          "opened": {"type": "string", "pattern": "^\\d{4}-\\d{2}$"},
+          "next_fee_month": {"type": "string", "pattern": "^\\d{4}-\\d{2}$"}
+        }
+      }
+    },
+    "point_balances": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["program", "units"],
+        "properties": {
+          "program": {"type": "string"},
+          "units": {"type": "number", "minimum": 0},
+          "expires": {"type": "string", "pattern": "^\\d{4}-\\d{2}(-\\d{2})?$"}
+        }
+      }
+    },
+    "pays_in_full": {"type": ["boolean", "string"], "enum": [true, false, "declined"], "description": "Do they clear every card in full each month?"},
+    "carried_debt": {
+      "type": "object", "additionalProperties": false, "required": ["amount"],
+      "properties": {
+        "amount": {"type": "number", "minimum": 0, "description": "Card debt carried from month to month, in the home currency"},
+        "interest_pct": {"type": "number", "minimum": 0, "description": "Yearly rate from their own statement"}
+      }
+    },
+    "goal": {"type": "string", "enum": ["cash", "travel", "lower_fees", "mixed", "declined"]},
+    "trip": {"type": "string", "description": "Where, when, how many people and what cabin or hotel, if travel is the goal"},
+    "timeline": {"type": "string", "description": "When they want the result, such as 2027-06, within a year, no rush, or declined"},
+    "risk": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "max_new_cards": {"type": "integer", "minimum": 0, "description": "Most new cards they would open in the next year"},
+        "max_total_fees": {"type": "number", "minimum": 0, "description": "Most they would pay in yearly fees, in the home currency"},
+        "loan_soon": {"type": ["boolean", "string"], "enum": [true, false, "declined"], "description": "Applying for a mortgage or other large loan in the next year or two"},
+        "effort": {"type": "string", "enum": ["low", "medium", "high"], "description": "How much tracking of categories, credits and dates they will put up with"}
+      }
+    }
+  }
+}
