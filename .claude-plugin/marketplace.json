@@ -85,6 +85,14 @@
       "skills": [
         "./skills/roblox-chat-update-checker"
       ]
+    },
+    {
+      "name": "office-accessibility-check",
+      "source": "./plugins/office-accessibility-check",
+      "description": "Finds accessibility barriers in Word and PowerPoint files, explains them plainly, and fixes a copy.",
+      "skills": [
+        "./skills/office-accessibility-check"
+      ]
     }
   ]
 }
