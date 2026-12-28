@@ -1,0 +1,20 @@
+{
+  "name": "credit-card-rewards-advisor",
+  "version": "1.0.0",
+  "description": "Works out which credit cards, points and miles are worth it for one person, in the US or elsewhere, with sums that can be checked.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "credit cards",
+    "points",
+    "miles",
+    "award travel",
+    "annual fee",
+    "cash back",
+    "foreign transaction fees"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

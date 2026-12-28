@@ -1,0 +1,90 @@
+{
+ "profile": {
+  "residence": "GH",
+  "card_countries": [
+   "GH",
+   "US"
+  ],
+  "home_currency": "GHS",
+  "spend": [
+   {
+    "bucket": "groceries and fuel",
+    "annual": 60000
+   },
+   {
+    "bucket": "online tools",
+    "annual": 2400,
+    "currency": "USD"
+   },
+   {
+    "bucket": "travel abroad",
+    "annual": 1500,
+    "currency": "EUR"
+   }
+  ],
+  "existing_cards": [
+   {
+    "name": "Example Local Card",
+    "country": "GH",
+    "currency": "GHS"
+   },
+   {
+    "name": "Example Dollar Card",
+    "country": "US",
+    "currency": "USD"
+   }
+  ],
+  "pays_in_full": true,
+  "goal": "lower_fees",
+  "timeline": "no rush",
+  "risk": {
+   "max_new_cards": 1,
+   "loan_soon": false,
+   "effort": "low"
+  }
+ },
+ "fx": {
+  "USD": {"value": 12, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+  "EUR": {"value": 13, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+ },
+ "cards": [
+  {
+   "name": "Example Local Card",
+   "status": "held",
+   "currency": "GHS",
+   "unit_value": {"value": 0.1, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "annual_fee": {"value": 200, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "fx_fee_pct": 4.5,
+   "base": {
+    "units": {"value": 1, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+    "per": {"value": 10, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+   }
+  },
+  {
+   "name": "Example Dollar Card",
+   "status": "held",
+   "kind": "cash",
+   "currency": "USD",
+   "annual_fee": {"value": 0, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "fx_fee_pct": {"value": 0, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "funding_pct": {"value": 1.2, "source": "estimate"},
+   "base": {
+    "units": {"value": 1.5, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+    "per": 100
+   }
+  },
+  {
+   "name": "Example Airline Card",
+   "status": "candidate",
+   "currency": "GHS",
+   "unit_value": {"value": 0.15, "source": "estimate"},
+   "annual_fee": {"value": 600, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "fx_fee_pct": {"value": 3, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "min_monthly_spend": {"value": 3000, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "base": {
+    "units": {"value": 1, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+    "per": {"value": 12, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+   }
+  }
+ ]
+}

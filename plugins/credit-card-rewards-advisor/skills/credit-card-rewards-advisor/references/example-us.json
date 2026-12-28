@@ -1,0 +1,151 @@
+{
+ "profile": {
+  "residence": "US",
+  "card_countries": [
+   "US"
+  ],
+  "home_currency": "USD",
+  "spend": [
+   {
+    "bucket": "groceries",
+    "annual": 9000
+   },
+   {
+    "bucket": "dining",
+    "annual": 5000
+   },
+   {
+    "bucket": "flights and hotels",
+    "annual": 4000
+   },
+   {
+    "bucket": "everything else",
+    "annual": 14000
+   }
+  ],
+  "existing_cards": [
+   {
+    "name": "Example Premium Card",
+    "next_fee_month": "2027-03"
+   },
+   {
+    "name": "Example Flat Card"
+   }
+  ],
+  "point_balances": [
+   {
+    "program": "Example Points",
+    "units": 85000
+   }
+  ],
+  "pays_in_full": true,
+  "goal": "travel",
+  "trip": "Two people to Lisbon, economy, May 2027",
+  "timeline": "2027-05",
+  "risk": {
+   "max_new_cards": 1,
+   "loan_soon": false,
+   "effort": "medium"
+  }
+ },
+ "baseline_pct": {"value": 2, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+ "cards": [
+  {
+   "name": "Example Premium Card",
+   "status": "held",
+   "unit_value": {"value": 0.014, "source": "estimate"},
+   "annual_fee": {"value": 550, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "base": {
+    "units": {"value": 1, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+   },
+   "earn": [
+    {
+     "buckets": [
+      "dining",
+      "flights and hotels"
+     ],
+     "units": {"value": 3, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+    }
+   ],
+   "credits": [
+    {
+     "name": "travel credit",
+     "face": {"value": 200, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+     "would_pay": 200
+    },
+    {
+     "name": "monthly food delivery credit",
+     "face": {"value": 180, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+     "would_pay": 45
+    },
+    {
+     "name": "store credit",
+     "face": {"value": 100, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+     "would_pay": 0
+    }
+   ],
+   "perks": [
+    {
+     "name": "airport lounge",
+     "times": 2,
+     "saves_each": {"value": 25, "source": "estimate"}
+    }
+   ]
+  },
+  {
+   "name": "Example Flat Card",
+   "status": "held",
+   "kind": "cash",
+   "annual_fee": {"value": 0, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "base": {
+    "units": {"value": 2, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+    "per": 100
+   }
+  },
+  {
+   "name": "Example Everyday Card",
+   "status": "candidate",
+   "unit_value": {"value": 0.014, "source": "estimate"},
+   "annual_fee": {"value": 95, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "base": {
+    "units": {"value": 1, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+   },
+   "earn": [
+    {
+     "buckets": [
+      "groceries"
+     ],
+     "units": {"value": 4, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+     "cap": {"value": 6000, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+    },
+    {
+     "buckets": [
+      "dining"
+     ],
+     "units": {"value": 3, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+    }
+   ],
+   "bonus": {
+    "units": 50000,
+    "spend": {"value": 3000, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+    "months": {"value": 3, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+   }
+  }
+ ],
+ "redemptions": [
+  {
+   "name": "Partner airline seats",
+   "cash_price": {"value": 1300, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "units": {"value": 60000, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "fees": {"value": 220, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "cash_out_value": {"value": 0.01, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "transfer_step": {"value": 1000, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+  },
+  {
+   "name": "Bank travel site",
+   "cash_price": {"value": 1300, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "units": {"value": 104000, "source": "https://example.com/terms", "as_of": "2026-12-28"},
+   "cash_out_value": {"value": 0.01, "source": "https://example.com/terms", "as_of": "2026-12-28"}
+  }
+ ]
+}
