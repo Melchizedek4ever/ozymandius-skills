@@ -1,0 +1,23 @@
+{
+  "doc_id": "MAIL-1001",
+  "doc_type": "invoice",
+  "vendor_id": null,
+  "fields": {
+    "vendor_name": {"value": "HARBOR PAPER CO", "span": "HARBOR PAPER CO", "page": 1, "confidence": 0.99},
+    "doc_number": {"value": "INV-2041", "span": "Invoice No: INV-2041", "page": 1, "confidence": 0.99},
+    "po_number": {"value": "PO-778", "span": "PO: PO-778", "page": 1, "confidence": 0.98},
+    "currency": {"value": "USD", "span": "Total due (USD)", "page": 1, "confidence": 0.99},
+    "issue_date": {"value": "3 November 2026", "span": "Invoice Date: 3 November 2026", "page": 1, "confidence": 0.98},
+    "due_date": {"value": "3 December 2026", "span": "Due Date: 3 December 2026", "page": 1, "confidence": 0.98},
+    "service_start": null,
+    "service_end": null,
+    "subtotal": {"value": "412.00", "span": "Subtotal 412.00", "page": 1, "confidence": 0.99},
+    "tax_amount": {"value": "20.60", "span": "Sales tax (5%) 20.60", "page": 1, "confidence": 0.97},
+    "total": {"value": "432.60", "span": "Total due (USD) 432.60", "page": 1, "confidence": 0.99}
+  },
+  "line_items": [
+    {"description": "A4 printer paper", "quantity": "40", "unit_price": "8.50", "amount": "340.00", "span": "A4 printer paper 40 8.50 340.00", "page": 1, "confidence": 0.98},
+    {"description": "Ink cartridge, black", "quantity": "2", "unit_price": "36.00", "amount": "72.00", "span": "Ink cartridge, black 2 36.00 72.00", "page": 1, "confidence": 0.98}
+  ],
+  "adjustments": []
+}

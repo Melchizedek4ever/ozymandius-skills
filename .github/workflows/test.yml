@@ -26,6 +26,7 @@ jobs:
       - run: python tests/test_roblox_chat.py
       - run: python tests/test_office_accessibility.py
       - run: python tests/test_credit_card_rewards.py
+      - run: python tests/test_doc_intake.py
       - run: python tests/test_clarity_framework.py
       - run: scripts/build_zips.sh
   clarity:

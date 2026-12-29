@@ -1,0 +1,6 @@
+{
+  "entity": {"name": "Example Studio Inc", "jurisdiction": "US-OR", "tax_id_present": true, "accounting_basis": "accrual"},
+  "period": {"start": "2026-11-01", "end": "2026-11-30", "timezone": "America/Los_Angeles", "currency": "USD"},
+  "sensitivity_flags": {"PII": false, "client_matter_confidentiality": false, "potential_fraud": false, "cross_border_nexus": false},
+  "rules": {"expected_currency": "USD", "po_tolerance": "2% or 25.00", "approver": "Lee Example", "confidential_terms": []}
+}

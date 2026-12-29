@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "doc-intake-normalizer/invoice-schema.json",
+  "title": "Normalized document",
+  "description": "Shape of normalized_doc in the check report. null means the document does not show the value. UNREADABLE means it is printed but cannot be read with certainty. Money and quantities are exact decimal strings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "doc_id", "doc_type", "doc_number", "po_number", "idempotency_hash", "source_hash", "vendor", "currency", "dates", "line_items", "adjustments", "subtotal", "tax_amount", "tax_basis", "total", "confidence_flags", "redaction_tags", "evidence"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "doc_id": {"description": "Your own ID for this delivery, such as a message or file ID", "type": "string", "minLength": 1},
+    "doc_type": {"enum": ["invoice", "po", "receipt", "credit_note"]},
+    "doc_number": {"description": "The number printed on the document", "$ref": "#/$defs/maybe_text"},
+    "po_number": {"description": "Purchase order quoted on the document", "$ref": "#/$defs/maybe_text"},
+    "idempotency_hash": {"description": "Same document, same key, on every delivery. Built from type, vendor name, number, issue date, currency and total. Falls back to source_hash when one of those is missing.", "$ref": "#/$defs/hash"},
+    "source_hash": {"description": "SHA-256 of the original file, or of the masked text if no file was given", "$ref": "#/$defs/hash"},
+    "vendor": {"type": "object", "additionalProperties": false, "required": ["id", "name", "tax_id_present", "bank_details_present"], "properties": {"id": {"description": "Your vendor ID, if known", "type": ["string", "null"]}, "name": {"$ref": "#/$defs/maybe_text"}, "tax_id_present": {"description": "Never the number itself", "type": ["boolean", "null"]}, "bank_details_present": {"description": "True if bank details were found and masked. null does not mean there are none.", "enum": [true, null]}}},
+    "currency": {"anyOf": [{"$ref": "#/$defs/currency"}, {"const": "UNREADABLE"}, {"type": "null"}]},
+    "dates": {"type": "object", "additionalProperties": false, "required": ["issue", "due", "service_period"], "properties": {"issue": {"$ref": "#/$defs/maybe_date"}, "due": {"$ref": "#/$defs/maybe_date"}, "service_period": {"anyOf": [{"type": "null"}, {"type": "object", "additionalProperties": false, "required": ["start", "end"], "properties": {"start": {"$ref": "#/$defs/maybe_date"}, "end": {"$ref": "#/$defs/maybe_date"}}}]}}},
+    "line_items": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["line", "description", "quantity", "unit_price", "amount"], "properties": {"line": {"type": "integer", "minimum": 1}, "description": {"$ref": "#/$defs/maybe_text"}, "quantity": {"$ref": "#/$defs/maybe_decimal"}, "unit_price": {"$ref": "#/$defs/maybe_decimal"}, "amount": {"$ref": "#/$defs/maybe_decimal"}}}},
+    "adjustments": {"description": "Amounts printed between subtotal and total. discount, withholding and prepayment are subtracted.", "type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["kind", "label", "amount"], "properties": {"kind": {"enum": ["discount", "withholding", "prepayment", "shipping", "fee", "rounding", "other"]}, "label": {"$ref": "#/$defs/maybe_text"}, "amount": {"$ref": "#/$defs/maybe_decimal"}}}},
+    "subtotal": {"$ref": "#/$defs/maybe_decimal"},
+    "tax_amount": {"$ref": "#/$defs/maybe_decimal"},
+    "tax_basis": {"description": "Whether printed prices already include tax. null when unknown or when there is no tax.", "enum": ["inclusive", "exclusive", null]},
+    "total": {"$ref": "#/$defs/maybe_decimal"},
+    "confidence_flags": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["path", "flag", "confidence"], "properties": {"path": {"type": "string", "minLength": 1}, "flag": {"enum": ["LOW_CONFIDENCE", "NO_CONFIDENCE", "GIVEN_BY_PERSON", "NUMBER_STYLE_INFERRED", "DATE_ORDER_INFERRED", "CURRENCY_FROM_CONTEXT", "FUTURE_DATED", "MORE_DECIMALS_THAN_CURRENCY"]}, "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1}}}},
+    "redaction_tags": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["tag", "count"], "properties": {"tag": {"enum": ["IBAN", "SSN", "CARD", "BANK_ACCOUNT", "TAX_ID", "ID_NUMBER", "DATE_OF_BIRTH", "PHONE", "EMAIL", "CLIENT_MATTER"]}, "count": {"type": "integer", "minimum": 1}}}},
+    "evidence": {"description": "For each value: the masked quote and page it came from, or the person who gave it", "type": "object", "additionalProperties": {"anyOf": [{"type": "object", "additionalProperties": false, "required": ["span", "page"], "properties": {"span": {"anyOf": [{"type": "string", "minLength": 1}, {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 2}]}, "page": {"type": ["integer", "null"]}}}, {"type": "object", "additionalProperties": false, "required": ["given_by"], "properties": {"given_by": {"type": "string", "minLength": 1}}}]}}
+  },
+  "$defs": {
+    "decimal": {"type": "string", "pattern": "^-?\\d+(\\.\\d+)?$"},
+    "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "currency": {"type": "string", "pattern": "^[A-Z]{3}$", "description": "ISO 4217"},
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "maybe_text": {"anyOf": [{"type": "string", "minLength": 1}, {"const": "UNREADABLE"}, {"type": "null"}]},
+    "maybe_decimal": {"anyOf": [{"$ref": "#/$defs/decimal"}, {"const": "UNREADABLE"}, {"type": "null"}]},
+    "maybe_date": {"anyOf": [{"$ref": "#/$defs/date"}, {"const": "UNREADABLE"}, {"type": "null"}]}
+  }
+}
