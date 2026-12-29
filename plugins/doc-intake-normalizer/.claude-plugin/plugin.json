@@ -1,0 +1,21 @@
+{
+  "name": "doc-intake-normalizer",
+  "version": "1.0.0",
+  "description": "Turns invoices, purchase orders, receipts and credit notes into one checked record, and stops for a person when something is wrong.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "invoice extraction",
+    "purchase orders",
+    "receipts",
+    "OCR",
+    "accounts payable",
+    "n8n",
+    "Make",
+    "idempotency"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

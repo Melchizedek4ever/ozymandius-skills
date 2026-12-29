@@ -16,6 +16,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [roblox-chat-update-checker](plugins/roblox-chat-update-checker) | Finds code that Roblox's 2027 chat change will break |
 | [office-accessibility-check](plugins/office-accessibility-check) | Finds and fixes accessibility barriers in Word and PowerPoint files |
 | [credit-card-rewards-advisor](plugins/credit-card-rewards-advisor) | Works out which cards, points and miles are worth it, in the US or elsewhere |
+| [doc-intake-normalizer](plugins/doc-intake-normalizer) | Turns invoices, purchase orders and receipts into one checked record for n8n, Make or a script |
 
 ## Install
 
@@ -45,6 +46,7 @@ python3 tests/test_geo_facts.py
 python3 tests/test_roblox_chat.py
 python3 tests/test_office_accessibility.py
 python3 tests/test_credit_card_rewards.py
+python3 tests/test_doc_intake.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 scripts/build_zips.sh

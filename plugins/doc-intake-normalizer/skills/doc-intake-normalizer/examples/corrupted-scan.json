@@ -1,0 +1,21 @@
+{
+  "doc_id": "SCAN-0457",
+  "doc_type": "invoice",
+  "vendor_id": null,
+  "fields": {
+    "vendor_name": {"value": "NORTHWIND FRElGHT", "span": "NORTHWIND FRElGHT", "page": 1, "confidence": 0.71},
+    "doc_number": {"value": "88120", "span": "Invoice # 88120", "page": 1, "confidence": 0.98},
+    "po_number": null,
+    "currency": {"value": "$", "span": "TOTAL $2,715.29", "page": 1, "confidence": 0.97},
+    "issue_date": {"value": "05/11/2026", "span": "Date: 05/11/2026", "page": 1, "confidence": 0.96},
+    "due_date": {"value": "05/12/2026", "span": "Due: 05/12/2026", "page": 1, "confidence": 0.96},
+    "subtotal": {"value": "$1,958.60", "span": "Subtotal $1,958.60", "page": 1, "confidence": 0.98},
+    "tax_amount": {"value": "$156.69", "span": "Tax $156.69", "page": 1, "confidence": 0.98},
+    "total": {"value": "$2,715.29", "span": "TOTAL $2,715.29", "page": 1, "confidence": 0.99}
+  },
+  "line_items": [
+    {"description": "Shipping, October", "quantity": "1", "unit_price": "1,865.40", "amount": "1,865.40", "span": "Shipping, October 1 1,865.40 1,865.40", "page": 1, "confidence": 0.97},
+    {"description": "Fuel surcharge", "quantity": "1", "unit_price": "93.2O", "amount": "93.2O", "span": "Fuel surcharge 1 93.2O 93.2O", "page": 1, "confidence": 0.62}
+  ],
+  "adjustments": []
+}

@@ -1,0 +1,16 @@
+HARBOR PAPER CO
+Invoice No: INV-2041          PO: PO-778
+Invoice Date: 3 November 2026
+Due Date: 3 December 2026
+Bill to: Example Studio Inc
+
+Description            Qty   Unit price     Amount
+A4 printer paper        40         8.50     340.00
+Ink cartridge, black     2        36.00      72.00
+
+Subtotal                                    412.00
+Sales tax (5%)                               20.60
+Total due (USD)                             432.60
+
+Pay to: Account number 004417820931
+Questions: billing@harborpaper.example

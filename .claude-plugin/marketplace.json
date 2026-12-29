@@ -101,6 +101,14 @@
       "skills": [
         "./skills/credit-card-rewards-advisor"
       ]
+    },
+    {
+      "name": "doc-intake-normalizer",
+      "source": "./plugins/doc-intake-normalizer",
+      "description": "Turns invoices, purchase orders, receipts and credit notes into one checked record, and stops for a person when something is wrong.",
+      "skills": [
+        "./skills/doc-intake-normalizer"
+      ]
     }
   ]
 }
