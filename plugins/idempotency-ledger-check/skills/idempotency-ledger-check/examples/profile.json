@@ -1,0 +1,9 @@
+{
+  "action_type": "payments.create",
+  "key_fields": ["invoice"],
+  "money_fields": [{ "path": "amount", "unit": "major", "currency_path": "currency" }],
+  "scope": "tenant",
+  "lease_ms": 60000,
+  "max_attempts": 3,
+  "on_expired_lease": "HOLD"
+}
