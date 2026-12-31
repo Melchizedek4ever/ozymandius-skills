@@ -94,7 +94,7 @@ A takeover waits `takeover_grace_ms` past the lease and raises the fence. An old
 |---|---|---|
 | `EXECUTE` | `FIRST_ATTEMPT`, `RETRY`, `LEASE_TAKEN_OVER` | Run once, then commit |
 | `REPLAY` | `ALREADY_COMPLETED`, `CONFIRMED_BY_SERVICE` | Use `receipt` |
-| `CONFLICT_DENIED` | `PAYLOAD_CONFLICT` | Same action, other details. Show the user what differs; ask which is right |
+| `CONFLICT_DENIED` | `PAYLOAD_CONFLICT` | Same action, other details. The ledger keeps a hash, not the old details, so do not guess them. Ask the user to compare with the first request |
 | | `EARLIER_ATTEMPT_REFUSED` | It failed for good. Ask the user |
 | `HOLD_FOR_HUMAN_REVIEW` | `LEASE_HELD_BY_ANOTHER_RUN` | Another run is busy. Check again after the lease |
 | | `EARLIER_OUTCOME_UNKNOWN`, `OUTCOME_UNKNOWN` | A person checks the service, then runs `resolve`. **Urgent for payments** |
