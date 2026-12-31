@@ -1,0 +1,5 @@
+{
+  "schema_version": 1, "tenant_id": "acme", "actor_id": "ap-agent",
+  "action_type": "payments.create", "target_resource": "vendor:V-204",
+  "payload": { "invoice": "INV-881", "amount": "1520.00", "currency": "USD", "timestamp": "2027-01-04T09:00:00Z" }
+}

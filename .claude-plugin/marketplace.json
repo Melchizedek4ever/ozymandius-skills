@@ -117,6 +117,14 @@
       "skills": [
         "./skills/write-authority-firewall"
       ]
+    },
+    {
+      "name": "idempotency-ledger-check",
+      "source": "./plugins/idempotency-ledger-check",
+      "description": "Stops retries, webhook replays and agent loops from paying, sending or changing something twice.",
+      "skills": [
+        "./skills/idempotency-ledger-check"
+      ]
     }
   ]
 }
