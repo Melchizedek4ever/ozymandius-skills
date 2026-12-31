@@ -17,6 +17,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [office-accessibility-check](plugins/office-accessibility-check) | Finds and fixes accessibility barriers in Word and PowerPoint files |
 | [credit-card-rewards-advisor](plugins/credit-card-rewards-advisor) | Works out which cards, points and miles are worth it, in the US or elsewhere |
 | [doc-intake-normalizer](plugins/doc-intake-normalizer) | Turns invoices, purchase orders and receipts into one checked record for n8n, Make or a script |
+| [privilege-redaction-gate](plugins/privilege-redaction-gate) | Replaces client identifiers with tokens before an AI reads a legal file, or holds the file for a person |
 
 ## Install
 
@@ -49,6 +50,7 @@ python3 tests/test_credit_card_rewards.py
 python3 tests/test_doc_intake.py
 python3 tests/test_clarity_framework.py
 scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
+(cd plugins/privilege-redaction-gate/skills/privilege-redaction-gate && npm ci && npm test)   # Node 20.19+
 scripts/build_zips.sh
 ```
 

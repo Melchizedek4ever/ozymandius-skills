@@ -1,0 +1,18 @@
+{
+  "name": "privilege-redaction-gate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local gate that swaps client identifiers for tokens before text reaches an AI, or holds the document for a person.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "privilege-redaction-gate": "dist/src/cli.js" },
+  "exports": "./dist/src/redact.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-timeout=60000 dist/tests/redact.test.js"
+  },
+  "dependencies": { "pdfjs-dist": "5.4.624", "zod": "4.6.7" },
+  "devDependencies": { "@types/node": "20.19.43", "typescript": "7.1.2" }
+}

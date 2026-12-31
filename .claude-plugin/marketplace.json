@@ -109,6 +109,14 @@
       "skills": [
         "./skills/doc-intake-normalizer"
       ]
+    },
+    {
+      "name": "privilege-redaction-gate",
+      "source": "./plugins/privilege-redaction-gate",
+      "description": "Replaces client identifiers with tokens on your computer before an AI reads a legal file, or holds the file for a person.",
+      "skills": [
+        "./skills/privilege-redaction-gate"
+      ]
     }
   ]
 }
