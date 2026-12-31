@@ -1,0 +1,12 @@
+{
+  "name": "idempotency-ledger-check",
+  "version": "1.0.0",
+  "description": "Stops retries, webhook replays and agent loops from paying, sending or changing something twice.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": ["idempotency", "retries", "webhooks", "deduplication", "agents"],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

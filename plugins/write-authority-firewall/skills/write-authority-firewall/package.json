@@ -1,0 +1,19 @@
+{
+  "name": "write-authority-firewall",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fail-closed gate between AI agents and the tools that change things: policy, limits, signed approval, audit trail.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "write-authority-firewall": "dist/src/cli.js" },
+  "exports": "./dist/src/firewall.js",
+  "types": "./dist/src/firewall.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-timeout=60000 dist/tests/firewall.test.js"
+  },
+  "dependencies": { "zod": "4.6.7" },
+  "devDependencies": { "@types/node": "20.19.43", "typescript": "7.1.2" }
+}

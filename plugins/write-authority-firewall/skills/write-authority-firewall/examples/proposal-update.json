@@ -1,0 +1,6 @@
+{
+  "schema_version": 1, "proposal_id": "prop-1003", "run_id": "run-78", "actor_id": "crm-agent",
+  "tool": "crm", "action": "update_contact", "resource": { "type": "contact", "id": "C-5512" },
+  "args": { "job_title": "Operations Manager" },
+  "idempotency_key": "crm-C-5512-title"
+}

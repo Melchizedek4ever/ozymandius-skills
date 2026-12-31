@@ -67,3 +67,36 @@ jobs:
       - run: pip install "pydantic>=2,<3"
       - run: npm ci
       - run: npm test
+  write-firewall:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        node: ["20", "24"]
+    defaults:
+      run:
+        working-directory: plugins/write-authority-firewall/skills/write-authority-firewall
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+      - run: npm test
+      - run: node examples/demo.mjs
+  idempotency-ledger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        node: ["20", "24"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+        working-directory: plugins/write-authority-firewall/skills/write-authority-firewall
+      - run: npm ci && npm test && node examples/demo.mjs
+        working-directory: plugins/idempotency-ledger-check/skills/idempotency-ledger-check
+      - run: node scripts/test_firewall_with_ledger.mjs

@@ -1,0 +1,19 @@
+{
+  "name": "idempotency-ledger-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fail-closed ledger that stops payments, emails and other actions from running twice.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "idempotency-ledger-check": "dist/src/cli.js" },
+  "exports": "./dist/src/ledger.js",
+  "types": "./dist/src/ledger.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-timeout=60000 dist/tests/ledger.test.js"
+  },
+  "dependencies": { "zod": "4.6.7" },
+  "devDependencies": { "@types/node": "20.19.43", "typescript": "7.1.2" }
+}

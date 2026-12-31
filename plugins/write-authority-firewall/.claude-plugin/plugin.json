@@ -1,0 +1,12 @@
+{
+  "name": "write-authority-firewall",
+  "version": "1.0.0",
+  "description": "Stops AI agents from paying, sending, changing or deleting without a matching policy and, for risky actions, a signed approval.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": ["agents", "approval", "policy", "audit", "security"],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

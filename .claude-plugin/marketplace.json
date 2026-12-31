@@ -117,6 +117,22 @@
       "skills": [
         "./skills/privilege-redaction-gate"
       ]
+    },
+    {
+      "name": "write-authority-firewall",
+      "source": "./plugins/write-authority-firewall",
+      "description": "Stops AI agents from paying, sending, changing or deleting without a matching policy and, for risky actions, a signed approval.",
+      "skills": [
+        "./skills/write-authority-firewall"
+      ]
+    },
+    {
+      "name": "idempotency-ledger-check",
+      "source": "./plugins/idempotency-ledger-check",
+      "description": "Stops retries, webhook replays and agent loops from paying, sending or changing something twice.",
+      "skills": [
+        "./skills/idempotency-ledger-check"
+      ]
     }
   ]
 }

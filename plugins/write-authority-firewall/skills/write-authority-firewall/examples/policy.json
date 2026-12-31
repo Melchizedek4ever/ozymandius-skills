@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "policy_id": "example",
+  "default": "DENY",
+  "actors": { "ap-agent": { "roles": ["accounts-payable"] }, "crm-agent": { "roles": ["sales-ops"] } },
+  "approvers": { "finance-lead": { "roles": ["finance-approver"], "public_key": "MCowBQYDK2VwAyEAM4FjBYg3U1CuU1r7JFPpb06Ut5/0pxbh3ML0l4ZxeLo=" } },
+  "rules": [
+    {
+      "id": "vendor-payment", "tool": "payments", "actions": ["create_payment"], "roles": ["accounts-payable"], "tier": "HIGH_RISK_WRITE",
+      "resource": { "type": "vendor", "ids": ["V-*"], "id_arg": "vendor_id" },
+      "allowed_args": ["vendor_id", "amount", "currency", "invoice"],
+      "amount": { "path": "amount", "unit": "major", "decimals": 2, "currency_path": "currency" },
+      "limits": { "per_run": 5, "per_actor": { "count": 20, "window_seconds": 86400 } },
+      "spend": { "currency": "USD", "max_per_call_minor": 500000, "max_per_run_minor": 1000000, "max_per_actor": { "minor": 2000000, "window_seconds": 86400 } },
+      "approval": { "role": "finance-approver", "ttl_seconds": 3600 }
+    },
+    {
+      "id": "contact-update", "tool": "crm", "actions": ["update_contact"], "roles": ["sales-ops"], "tier": "LOW_RISK_WRITE",
+      "resource": { "type": "contact", "ids": ["*"] },
+      "allowed_args": ["phone", "job_title", "owner"],
+      "limits": { "per_run": 50, "per_actor": { "count": 200, "window_seconds": 3600 } },
+      "approval": { "role": "finance-approver", "ttl_seconds": 3600 },
+      "anomalies": [{ "code": "OWNER_CHANGE", "path": "owner", "op": "present" }],
+      "redact": ["phone"]
+    }
+  ]
+}
