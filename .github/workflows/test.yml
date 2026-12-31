@@ -47,3 +47,20 @@ jobs:
           sudo tar xzf clarinet-linux-x64-glibc.tar.gz -C /usr/local/bin
       - run: python tests/test_clarity_framework.py
       - run: scripts/test_clarity_starters.sh
+  write-firewall:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        node: ["20", "24"]
+    defaults:
+      run:
+        working-directory: plugins/write-authority-firewall/skills/write-authority-firewall
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+      - run: npm test
+      - run: node examples/demo.mjs

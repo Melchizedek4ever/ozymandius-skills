@@ -1,0 +1,6 @@
+{
+  "schema_version": 1, "proposal_id": "prop-1002", "run_id": "run-77", "actor_id": "ap-agent",
+  "tool": "payments", "action": "create_payment", "resource": { "type": "vendor", "id": "V-204" },
+  "args": { "vendor_id": "V-204", "amount": "9800.00", "currency": "USD", "invoice": "INV-882" },
+  "idempotency_key": "pay-INV-882"
+}
