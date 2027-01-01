@@ -111,6 +111,14 @@
       ]
     },
     {
+      "name": "privilege-redaction-gate",
+      "source": "./plugins/privilege-redaction-gate",
+      "description": "Replaces client identifiers with tokens on your computer before an AI reads a legal file, or holds the file for a person.",
+      "skills": [
+        "./skills/privilege-redaction-gate"
+      ]
+    },
+    {
       "name": "write-authority-firewall",
       "source": "./plugins/write-authority-firewall",
       "description": "Stops AI agents from paying, sending, changing or deleting without a matching policy and, for risky actions, a signed approval.",

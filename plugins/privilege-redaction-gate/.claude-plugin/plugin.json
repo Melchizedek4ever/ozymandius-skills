@@ -1,0 +1,18 @@
+{
+  "name": "privilege-redaction-gate",
+  "version": "1.0.0",
+  "description": "Replaces client identifiers with tokens on your computer before an AI reads a legal file, or holds the file for a person.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": [
+    "redaction",
+    "legal",
+    "privilege",
+    "pseudonymisation",
+    "privacy"
+  ],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}
