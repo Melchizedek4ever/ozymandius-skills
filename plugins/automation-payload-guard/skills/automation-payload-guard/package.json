@@ -1,0 +1,19 @@
+{
+  "name": "automation-payload-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fail-closed check of the data passed between workflow steps, webhooks and agent tool calls.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "automation-payload-guard": "dist/src/cli.js" },
+  "exports": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-timeout=60000 dist/tests/guard.test.js"
+  },
+  "dependencies": { "zod": "^3.25.76 || ^4.0.0" },
+  "devDependencies": { "@types/node": "20.19.43", "typescript": "7.1.2" }
+}

@@ -1,0 +1,14 @@
+{
+  "invoice_id": "INV-1042",
+  "customer_id": " cus_88 ",
+  "customer_email": "pat@example.com",
+  "status": "open",
+  "currency": "USD",
+  "issued_on": "2026-12-31",
+  "line_items": [
+    { "sku": "A-1", "quantity": "2", "amount": "0.10" },
+    { "sku": "B-7", "quantity": 1, "amount": "0.20" }
+  ],
+  "tax_amount": "0.03",
+  "total_amount": "0.33"
+}

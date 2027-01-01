@@ -80,3 +80,24 @@ jobs:
       - run: npm ci && npm test && node examples/demo.mjs
         working-directory: plugins/idempotency-ledger-check/skills/idempotency-ledger-check
       - run: node scripts/test_firewall_with_ledger.mjs
+  payload-guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      matrix:
+        node: ["20", "24"]
+        zod: ["locked", "3.25.76"]
+    defaults:
+      run:
+        working-directory: plugins/automation-payload-guard/skills/automation-payload-guard
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci
+      - if: matrix.zod != 'locked'
+        run: npm install --no-save --ignore-scripts zod@${{ matrix.zod }}
+      - run: npm test
+      - run: node examples/demo.mjs
+      - run: npx --no-install automation-payload-guard --contract examples/contract.json --payload examples/payload-good.json --json
