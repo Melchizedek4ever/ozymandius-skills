@@ -133,6 +133,12 @@
       "skills": [
         "./skills/idempotency-ledger-check"
       ]
+    },
+    {
+      "name": "automation-payload-guard",
+      "source": "./plugins/automation-payload-guard",
+      "description": "Stops broken, missing or renamed data from moving between workflow steps, webhooks and agent tool calls.",
+      "skills": ["./skills/automation-payload-guard"]
     }
   ]
 }

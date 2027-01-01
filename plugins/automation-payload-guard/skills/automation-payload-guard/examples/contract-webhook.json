@@ -1,0 +1,24 @@
+{
+  "contract_id": "payment.received",
+  "contract_version": "2.0.0",
+  "workflow_id": "payments",
+  "step_id": "webhook-in",
+  "expires_at": "2030-01-01T00:00:00Z",
+  "required_headers": ["X-Event-Id"],
+  "replay": { "mode": "idempotency_header", "header": "X-Event-Id" },
+  "rules": {
+    "identifiers": ["/payment_id", "/tenant_id"],
+    "money": [{ "path": "/amount", "currency": "EUR" }],
+    "context_matches": [{ "path": "/tenant_id", "context_key": "tenant_id" }]
+  },
+  "schema": {
+    "type": "object",
+    "required": ["payment_id", "tenant_id", "amount", "paid_at"],
+    "properties": {
+      "payment_id": { "type": "string" },
+      "tenant_id": { "type": "string" },
+      "amount": { "type": "string", "format": "decimal" },
+      "paid_at": { "type": "string", "format": "date-time" }
+    }
+  }
+}

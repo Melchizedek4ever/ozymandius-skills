@@ -20,6 +20,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [privilege-redaction-gate](plugins/privilege-redaction-gate) | Replaces client identifiers with tokens before an AI reads a legal file, or holds the file for a person |
 | [write-authority-firewall](plugins/write-authority-firewall) | Holds an AI agent's payments, changes and deletions until policy and a person allow them |
 | [idempotency-ledger-check](plugins/idempotency-ledger-check) | Stops retries, webhook replays and agent loops from doing the same thing twice |
+| [automation-payload-guard](plugins/automation-payload-guard) | Stops broken, missing or renamed data from moving between workflow steps |
 
 ## Install
 
@@ -55,6 +56,7 @@ scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 (cd plugins/privilege-redaction-gate/skills/privilege-redaction-gate && npm ci && npm test)   # Node 20.19+
 (cd plugins/write-authority-firewall/skills/write-authority-firewall && npm ci && npm test)   # Node 20.19+
 (cd plugins/idempotency-ledger-check/skills/idempotency-ledger-check && npm ci && npm test)   # Node 20.19+
+(cd plugins/automation-payload-guard/skills/automation-payload-guard && npm ci && npm test)   # Node 20.19+
 node scripts/test_firewall_with_ledger.mjs   # after both skills above are built
 scripts/build_zips.sh
 ```

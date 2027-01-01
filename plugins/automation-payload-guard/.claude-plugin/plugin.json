@@ -1,0 +1,12 @@
+{
+  "name": "automation-payload-guard",
+  "version": "1.0.0",
+  "description": "Stops broken, missing or renamed data from moving between workflow steps, webhooks and agent tool calls.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": ["validation", "webhooks", "n8n", "data-contracts", "agents"],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

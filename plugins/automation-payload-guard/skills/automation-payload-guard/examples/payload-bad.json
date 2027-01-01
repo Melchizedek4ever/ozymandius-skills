@@ -1,0 +1,11 @@
+{
+  "invoice_id": "undefined",
+  "customer_id": null,
+  "customer_email": "pat@example.com",
+  "status": "OPEN",
+  "currency": "USD",
+  "issued_on": "2026-02-30",
+  "line_items": [{ "sku": "A-1", "quantity": "two", "amount": "0.105" }],
+  "tax_amount": "0.00",
+  "totalAmount": "0.10"
+}
