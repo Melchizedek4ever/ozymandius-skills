@@ -28,6 +28,7 @@ Run the test commands from the root `README.md` locally instead, and put the res
 - `idempotency-ledger-check`: did it already run?
 - `privilege-redaction-gate`: is this file safe for an AI to read?
 - `shadow-ai-matter-redactor`: may this prompt or draft leave? It takes the gate and the payload guard as hooks. Its `src/lexicon.ts` started as a copy of the gate's.
+- `outbound-claim-verifier`: is what this draft says true and allowed? It takes the gate and the matter redactor as hooks, and `guardedSender()` is an adapter for the firewall. Its last test runs against those three skills, and is skipped if they are not built.
 - `rail-reconciler-skill`: do two payment files agree? Its `receipt.json` is evidence for `dealroom-packet-skill`, which is on Agensi but not in this repository.
 
 ## Agensi

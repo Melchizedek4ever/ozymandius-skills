@@ -1,0 +1,10 @@
+{
+  "schema": "outbound-claims/draft@1.0.0",
+  "channel": "cold_email",
+  "subject": "Invoice checks for Contoso",
+  "body": "Hi Dana,\n\nLedgerline checks invoices against purchase orders and syncs with QuickBooks. Northwind Freight cut invoice errors by 40% in 90 days.\n\nStarter is $49 per month. You can cancel any time.\n\nAre you free for a 15-minute call next week?\n\nAda Obi, Ledgerline\n12 Harbor Road, Austin, TX 78701\nNot for you? Unsubscribe here: https://ledgerline.example/stop\n",
+  "from": "ada@ledgerline.example",
+  "to": ["dana@contoso.example"],
+  "recipient_names": ["Dana", "Contoso"],
+  "headers": { "List-Unsubscribe": "<https://ledgerline.example/stop>", "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" }
+}

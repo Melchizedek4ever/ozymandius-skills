@@ -1,0 +1,19 @@
+{
+  "name": "outbound-claim-verifier",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fail-closed check of claims, client names, prices and dates in outbound copy against an approved evidence registry.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "outbound-claim-verifier": "dist/src/cli.js" },
+  "exports": "./dist/src/verifier.js",
+  "types": "./dist/src/verifier.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"fs.chmodSync('dist/src/cli.js', 0o755)\"",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-timeout=60000 dist/tests/verifier.test.js"
+  },
+  "dependencies": { "zod": "^3.25.76 || ^4.0.0" },
+  "devDependencies": { "@types/node": "20.19.43", "typescript": "7.1.2" }
+}
