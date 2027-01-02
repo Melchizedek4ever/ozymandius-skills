@@ -1,0 +1,12 @@
+{
+  "name": "shadow-ai-matter-redactor",
+  "version": "1.0.0",
+  "description": "Replaces matter details with tokens before a prompt or draft leaves for an outside AI, and blocks privileged text and raw attachments.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": ["legal", "redaction", "privilege", "llm", "shadow-ai"],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

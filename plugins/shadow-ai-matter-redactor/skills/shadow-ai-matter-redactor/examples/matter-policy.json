@@ -1,0 +1,13 @@
+{
+  "schema": "shadow-ai/matter-policy@1.0.0",
+  "clients": [{ "name": "Marisol Quintanar", "aliases": ["Mari"], "kind": "person" }],
+  "counterparties": [{ "name": "Bluewater Tile LLC", "kind": "company" }],
+  "counsel": ["Devon Achebe"],
+  "matter_ids": [],
+  "matter_patterns": ["HL-####-###"],
+  "blocklist": ["Project Heron"],
+  "clauses": ["The Supplier shall keep all kiln temperatures secret for nine years after delivery."],
+  "keep": ["Travis County"],
+  "unlisted_names": "tokenize",
+  "approvers": {}
+}

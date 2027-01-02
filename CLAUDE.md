@@ -21,6 +21,9 @@ Public repository of agent skills. Keep personal details, tokens and client name
 - `automation-payload-guard`: is the data right?
 - `write-authority-firewall`: may this action run?
 - `idempotency-ledger-check`: did it already run?
+- `privilege-redaction-gate`: is this file safe for an AI to read?
+- `shadow-ai-matter-redactor`: may this prompt or draft leave? It takes the gate and the payload guard as hooks. Its `src/lexicon.ts` started as a copy of the gate's.
+- `rail-reconciler-skill`: do two payment files agree? Its `receipt.json` is evidence for `dealroom-packet-skill`, which is on Agensi but not in this repository.
 
 ## Agensi
 

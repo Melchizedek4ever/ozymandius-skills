@@ -1,0 +1,12 @@
+{
+  "name": "rail-reconciler-skill",
+  "version": "1.0.0",
+  "description": "Compares two payment files to the last decimal place, lists every open line and writes a receipt for closing packets.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": ["reconciliation", "payments", "bank", "payouts", "audit"],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}
