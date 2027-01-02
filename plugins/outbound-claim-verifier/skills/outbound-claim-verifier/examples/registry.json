@@ -1,0 +1,58 @@
+{
+  "schema": "outbound-claims/registry@1.0.0",
+  "registry_id": "ledgerline-claims",
+  "expires_on": "2099-12-31",
+  "sender": {
+    "names": ["Ledgerline", "Ada Obi"],
+    "contacts": ["ada@ledgerline.example", "https://ledgerline.example/stop"],
+    "postal_address": "12 Harbor Road, Austin, TX 78701"
+  },
+  "allowed_names": ["QuickBooks"],
+  "confidential_names": ["Project Heron"],
+  "matter_patterns": ["LL-####-###"],
+  "suppressed": ["@optedout.example"],
+  "records": [
+    {
+      "id": "cs-northwind", "type": "case_study", "status": "approved", "approved_by": "Head of Marketing", "approved_on": "2026-06-01", "valid_until": "2099-06-01",
+      "source": "case-studies/northwind.pdf, signed release of 28 May 2026",
+      "customer": { "names": ["Northwind Freight", "Northwind"], "may_name": true },
+      "facts": [
+        { "wording": "Northwind Freight cut invoice errors by 40% in 90 days.", "about": ["invoice errors", "errors"] },
+        { "wording": "Northwind Freight saves 12 hours per week on approvals.", "about": ["approvals"] }
+      ]
+    },
+    {
+      "id": "cs-food-wholesaler", "type": "case_study", "status": "approved", "approved_by": "Head of Marketing", "approved_on": "2026-07-10", "valid_until": "2099-07-10",
+      "source": "case-studies/globex.pdf, no permission to use the name",
+      "customer": { "names": ["Globex"], "may_name": false, "describe_as": "a food wholesaler" },
+      "facts": [{ "wording": "With us, a food wholesaler cut duplicate payments by 25%.", "about": ["duplicate payments"] }]
+    },
+    {
+      "id": "rates-2025", "type": "rate_card", "status": "approved", "approved_by": "Finance", "approved_on": "2025-01-01", "valid_until": "2025-12-31",
+      "source": "rate-card-2025.pdf",
+      "facts": [{ "wording": "Starter is $39 per month.", "about": ["Starter"] }]
+    },
+    {
+      "id": "rates-2026", "type": "rate_card", "status": "approved", "approved_by": "Finance", "approved_on": "2026-01-01", "valid_until": "2099-12-31",
+      "source": "rate-card-2026.pdf",
+      "facts": [
+        { "wording": "Starter is $49 per month.", "about": ["Starter"] },
+        { "wording": "You can cancel any time.", "about": ["cancel"] }
+      ]
+    },
+    {
+      "id": "soc2-2026", "type": "attestation", "status": "approved", "approved_by": "Security", "approved_on": "2026-03-01", "valid_until": "2099-03-01",
+      "source": "trust/soc2-type2-2026.pdf",
+      "names": ["SOC 2", "SOC 2 Type II"], "says": ["audited"],
+      "facts": [{ "wording": "We have a SOC 2 Type II report.", "about": ["SOC 2"] }]
+    },
+    {
+      "id": "spec-4", "type": "product_spec", "status": "approved", "approved_by": "Product", "approved_on": "2026-05-01", "valid_until": "2099-05-01",
+      "source": "product-spec-v4.md",
+      "facts": [
+        { "wording": "Ledgerline checks invoices against purchase orders and syncs with QuickBooks.", "about": ["invoices", "purchase orders", "QuickBooks"] },
+        { "wording": "Support replies within 4 hours on business days.", "about": ["support"] }
+      ]
+    }
+  ]
+}

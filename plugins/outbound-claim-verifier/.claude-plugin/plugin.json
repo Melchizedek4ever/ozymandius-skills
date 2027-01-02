@@ -1,0 +1,12 @@
+{
+  "name": "outbound-claim-verifier",
+  "version": "1.0.0",
+  "description": "Checks every claim in outbound copy against approved evidence, and blocks made-up figures, unapproved client names, old prices and guarantees.",
+  "author": {
+    "name": "Ozymandius",
+    "url": "https://ozymandius.tech"
+  },
+  "keywords": ["sales", "outreach", "fact-check", "claims", "compliance"],
+  "license": "AGPL-3.0-only",
+  "repository": "https://github.com/Melchizedek4ever/ozymandius-skills"
+}

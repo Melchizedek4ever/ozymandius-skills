@@ -23,6 +23,7 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [automation-payload-guard](plugins/automation-payload-guard) | Stops broken, missing or renamed data from moving between workflow steps |
 | [rail-reconciler-skill](plugins/rail-reconciler-skill) | Compares two payment files to the last decimal place and lists every open line |
 | [shadow-ai-matter-redactor](plugins/shadow-ai-matter-redactor) | Takes matter details out of prompts and drafts before they leave for an outside AI, or blocks them |
+| [outbound-claim-verifier](plugins/outbound-claim-verifier) | Checks every claim in a sales email, proposal or landing page against approved evidence before it goes out |
 
 ## Install
 
@@ -61,6 +62,7 @@ scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 (cd plugins/automation-payload-guard/skills/automation-payload-guard && npm ci && npm test)   # Node 20.19+
 (cd plugins/rail-reconciler-skill/skills/rail-reconciler-skill && npm ci && npm test)   # Node 20.19+
 (cd plugins/shadow-ai-matter-redactor/skills/shadow-ai-matter-redactor && npm ci && npm test)   # Node 20.19+
+(cd plugins/outbound-claim-verifier/skills/outbound-claim-verifier && npm ci && npm test)   # Node 20.19+
 node scripts/test_firewall_with_ledger.mjs   # after both skills above are built
 scripts/build_zips.sh
 ```
