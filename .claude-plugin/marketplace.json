@@ -139,6 +139,18 @@
       "source": "./plugins/automation-payload-guard",
       "description": "Stops broken, missing or renamed data from moving between workflow steps, webhooks and agent tool calls.",
       "skills": ["./skills/automation-payload-guard"]
+    },
+    {
+      "name": "rail-reconciler-skill",
+      "source": "./plugins/rail-reconciler-skill",
+      "description": "Compares two payment files to the last decimal place, lists every open line and writes a receipt for closing packets.",
+      "skills": ["./skills/rail-reconciler-skill"]
+    },
+    {
+      "name": "shadow-ai-matter-redactor",
+      "source": "./plugins/shadow-ai-matter-redactor",
+      "description": "Replaces matter details with tokens before a prompt or draft leaves for an outside AI, and blocks privileged text and raw attachments.",
+      "skills": ["./skills/shadow-ai-matter-redactor"]
     }
   ]
 }

@@ -7,7 +7,7 @@ Public repository of agent skills. Keep personal details, tokens and client name
 - A skill lives in `plugins/<name>/skills/<name>/` with `SKILL.md`, `README.md` and `assets/logo.svg` + `logo.png` (512 x 512).
 - Its plugin folder holds `.claude-plugin/plugin.json`, `.claude-plugin/icon.png` (same as the logo), `README.md`, `LICENSE` and `screenshots/` (1920 x 1200).
 - The two READMEs are the same apart from the licence link.
-- A new skill also goes in `.claude-plugin/marketplace.json`, both tables of the root `README.md` (skills and test commands) and `.github/workflows/test.yml`.
+- A new skill also goes in `.claude-plugin/marketplace.json` and both tables of the root `README.md` (skills and test commands).
 
 ## Conventions
 
@@ -16,11 +16,19 @@ Public repository of agent skills. Keep personal details, tokens and client name
 - TypeScript skills: Node 20.19+, strict, Zod, `node --test` on the built files, `"private": true`, build in `prepare`. None are on npm, so commands use `npx --no-install`.
 - Fail closed: any doubt ends in a block or a hold, and the command exits non-zero.
 
+## Checks
+
+GitHub Actions does not run for this account, and that will not change soon. Do not add or edit workflows, re-run checks or wait for them. A red check on a pull request says nothing about the code.
+Run the test commands from the root `README.md` locally instead, and put the results in the pull request.
+
 ## Related skills
 
 - `automation-payload-guard`: is the data right?
 - `write-authority-firewall`: may this action run?
 - `idempotency-ledger-check`: did it already run?
+- `privilege-redaction-gate`: is this file safe for an AI to read?
+- `shadow-ai-matter-redactor`: may this prompt or draft leave? It takes the gate and the payload guard as hooks. Its `src/lexicon.ts` started as a copy of the gate's.
+- `rail-reconciler-skill`: do two payment files agree? Its `receipt.json` is evidence for `dealroom-packet-skill`, which is on Agensi but not in this repository.
 
 ## Agensi
 

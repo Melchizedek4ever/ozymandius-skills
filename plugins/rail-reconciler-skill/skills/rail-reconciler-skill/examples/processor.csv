@@ -1,0 +1,7 @@
+id,created,type,net,fee,currency,payout
+txn_01,2026-12-28,charge,48.25,1.75,eur,po_501
+txn_02,2026-12-28,charge,96.80,3.20,eur,po_501
+txn_03,2026-12-29,refund,-20.00,0.00,eur,po_501
+txn_04,2026-12-29,charge,145.35,4.65,eur,po_502
+txn_05,2026-12-30,charge,77.40,2.60,eur,po_503
+txn_06,2026-12-30,payout,-125.05,0.00,eur,po_501

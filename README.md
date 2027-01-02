@@ -21,6 +21,8 @@ Skills for AI agents. The scripts run on your own computer. The document skills 
 | [write-authority-firewall](plugins/write-authority-firewall) | Holds an AI agent's payments, changes and deletions until policy and a person allow them |
 | [idempotency-ledger-check](plugins/idempotency-ledger-check) | Stops retries, webhook replays and agent loops from doing the same thing twice |
 | [automation-payload-guard](plugins/automation-payload-guard) | Stops broken, missing or renamed data from moving between workflow steps |
+| [rail-reconciler-skill](plugins/rail-reconciler-skill) | Compares two payment files to the last decimal place and lists every open line |
+| [shadow-ai-matter-redactor](plugins/shadow-ai-matter-redactor) | Takes matter details out of prompts and drafts before they leave for an outside AI, or blocks them |
 
 ## Install
 
@@ -57,6 +59,8 @@ scripts/test_clarity_starters.sh   # needs Clarinet 4.3+ and Node
 (cd plugins/write-authority-firewall/skills/write-authority-firewall && npm ci && npm test)   # Node 20.19+
 (cd plugins/idempotency-ledger-check/skills/idempotency-ledger-check && npm ci && npm test)   # Node 20.19+
 (cd plugins/automation-payload-guard/skills/automation-payload-guard && npm ci && npm test)   # Node 20.19+
+(cd plugins/rail-reconciler-skill/skills/rail-reconciler-skill && npm ci && npm test)   # Node 20.19+
+(cd plugins/shadow-ai-matter-redactor/skills/shadow-ai-matter-redactor && npm ci && npm test)   # Node 20.19+
 node scripts/test_firewall_with_ledger.mjs   # after both skills above are built
 scripts/build_zips.sh
 ```

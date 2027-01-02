@@ -1,0 +1,19 @@
+{
+  "name": "shadow-ai-matter-redactor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local, fail-closed redactor for legal matter details in prompts and outbound drafts.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20.19" },
+  "bin": { "shadow-ai-matter-redactor": "dist/src/cli.js" },
+  "exports": "./dist/src/redactor.js",
+  "types": "./dist/src/redactor.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"fs.chmodSync('dist/src/cli.js', 0o755)\"",
+    "prepare": "npm run build",
+    "test": "npm run build && node --test --test-timeout=60000 dist/tests/redactor.test.js"
+  },
+  "dependencies": { "zod": "^3.25.76 || ^4.0.0" },
+  "devDependencies": { "@types/node": "20.19.43", "typescript": "7.1.2" }
+}
